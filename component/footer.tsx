@@ -23,7 +23,7 @@ export default function Footer() {
             <p>
               <span className="font-semibold text-white">Email:</span>{" "}
               <a className={footerLinkClass} href="mailto:mutiasmk@gmail.com">
-                smkmusamojokerto.sch.id
+                smkmutukmojokerto@gmail.com
               </a>
             </p>
             <p>
