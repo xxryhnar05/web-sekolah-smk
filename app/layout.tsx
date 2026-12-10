@@ -40,7 +40,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) { 
   return (
-    <html lang="id" suppressHydrationWarning>
+    <html lang="id" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className={`${montserrat.variable} min-h-full flex flex-col`} suppressHydrationWarning>
         <SiteFrame>{children}</SiteFrame>
       </body>

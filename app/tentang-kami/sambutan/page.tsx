@@ -1,4 +1,4 @@
-﻿import { supabase } from "@/lib/supabaseClient";
+import { supabase } from "@/lib/supabaseClient";
 
 export const revalidate = 0;
 
@@ -16,160 +16,85 @@ export default async function SambutanPage() {
     throw new Error("Gagal memuat sambutan kepala sekolah.", { cause: error });
   }
 
-  // Ambil nama sekolah dari JSON school_data (jika ada)
   const schoolData = (profile?.school_data as Record<string, any>) || {};
   const schoolName = schoolData.nama_sekolah || schoolData.name || "Sekolah";
-
-  // Pisahkan teks sambutan berdasarkan baris baru/paragraf
-  const rawSpeech = profile?.welcome_speech || "";
-  const paragraphs = rawSpeech
-    ? rawSpeech.split("\n").filter((p: string) => p.trim() !== "")
-    : [];
-
-  // Ambil paragraf pertama sebagai quote/kutipan pembuka jika ada, sisa paragraf menjadi isi
-  const quoteText = paragraphs.length > 0 ? paragraphs[0] : null;
-  const mainParagraphs =
-    paragraphs.length > 1 ? paragraphs.slice(1) : paragraphs;
+  const paragraphs = (profile?.welcome_speech || "")
+    .split("\n")
+    .map((paragraph: string) => paragraph.trim())
+    .filter(Boolean);
 
   return (
-  <div className="min-h-screen font-sans text-slate-300 antialiased">
-    <main className="w-full px-6 pt-0 pb-8 lg:px-8">
-      {/* Header Elegan dengan Nama Sekolah & Aksen Emas */}
-      <div className="mb-7 text-center">
-        <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-          <span className="h-px w-8 bg-amber-400/50"></span>
-          Profil Pimpinan &bull; {schoolName}
-          <span className="h-px w-8 bg-amber-400/50"></span>
-        </p>
+    <section className="welcome-page relative left-1/2 -my-16 w-screen -translate-x-1/2 overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 pt-18 pb-8 text-slate-700 sm:px-8 sm:pt-20 sm:pb-10 lg:px-12 md:-my-24">
+      <div aria-hidden="true" className="welcome-decoration">
+        <span className="welcome-orb" />
+        <span className="welcome-orb welcome-orb-bottom" />
+        <span className="welcome-dots welcome-dots-top" />
+        <span className="welcome-dots welcome-dots-bottom" />
       </div>
 
-      <div className="mb-4 flex justify-center">
-        <div className="w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 p-5 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 md:p-7">
-          <h1 className="text-center text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+      <div className="relative z-10 mx-auto max-w-[1440px]">
+<header className="welcome-heading mb-16 text-center sm:mb-20">
+          <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
             Sambutan Kepala Sekolah
+          </p>
+          <h1 className="welcome-title text-3xl font-bold tracking-tight text-[#171b25] sm:text-4xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+            Sambutan <span className="text-[#2149b5]">Kepala Sekolah</span>
           </h1>
-        </div>
-      </div>
+        </header>
 
-      {/* =====================================================
-          GRID UTAMA
-          Foto tetap di kiri, teks sambutan di kanan
-          ===================================================== */}
-      <div className="mt-12 grid grid-cols-5 items-start gap-12 lg:grid-cols-14 lg:translate-x-6 lg:gap-11">
-
-        {/* =====================================================
-            KOLOM KIRI: FOTO & IDENTITAS
-            Posisi foto TIDAK diubah
-            ===================================================== */}
-        <div className="flex flex-col items-center lg:col-span-5 lg:items-start">
-          <div className="flex w-full max-w-150 flex-col items-center lg:sticky lg:top-24 lg:items-start">
-
-            {/* Foto Transparan */}
-            <div className="relative mt-4 w-full overflow-hidden lg:-ml-30 lg:w-[calc(100%+3rem)]">
+        <div className="welcome-card grid items-stretch gap-5 lg:grid-cols-[minmax(300px,0.48fr)_minmax(0,1fr)] lg:gap-7">
+          <aside className="welcome-profile flex flex-col gap-4">
+            <div className="welcome-portrait relative overflow-hidden rounded-[1.5rem]">
               {profile?.headmaster_photo_url ? (
-                <>
-                  <img
-                    src={profile.headmaster_photo_url}
-                    alt={
-                      profile.headmaster_name || "Kepala Sekolah"
-                    }
-                    className="h-auto max-h-170 w-full object-contain object-bottom drop-shadow-[0_20px_30px_rgba(0,0,0,0.28)]"
-                  />
-
-                  {/* Gradien bawah foto */}
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-[#0a1429] to-transparent"></div>
-                </>
+                <img
+                  src={profile.headmaster_photo_url}
+                  alt={profile.headmaster_name || "Kepala Sekolah"}
+                  className="welcome-portrait-image block h-auto w-full rounded-[1.5rem] object-contain"
+                />
               ) : (
-                <div className="flex h-full w-full flex-col items-center justify-center p-6 text-slate-500">
-                  <svg
-                    className="h-16 w-16 stroke-1 text-slate-600"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"
-                    />
-                  </svg>
-
-                  <span className="mt-2 text-xs font-medium">
-                    Foto Belum Tersedia
-                  </span>
+                <div className="grid min-h-72 place-items-center rounded-[1.5rem] bg-white/50 text-[#7183b6]">
+                  <div className="text-center">
+                    <svg className="mx-auto h-16 w-16 stroke-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" /></svg>
+                    <span className="mt-2 block text-sm">Foto belum tersedia</span>
+                  </div>
                 </div>
               )}
             </div>
-
-            {/* Identitas Kepala Sekolah */}
-            <div className="mt-6 w-full text-center lg:-ml-30 lg:w-[calc(100%+3rem)] lg:text-left">
-              <h2 className="text-lg font-bold leading-snug text-white">
-                {profile?.headmaster_name || "Nama Kepala Sekolah"}
-              </h2>
-
-              <p className="mt-1 text-sm font-medium uppercase tracking-wider text-amber-400/80">
-                Kepala {schoolName}
-              </p>
+            <div className="welcome-identity rounded-2xl px-6 py-5 shadow-[0_12px_30px_rgba(31,55,110,0.08)] sm:px-8 sm:py-6">
+              <h2 className="text-xl font-bold leading-snug text-[#172b68] sm:text-2xl">{profile?.headmaster_name || "Nama Kepala Sekolah"}</h2>
+              <p className="mt-1 text-sm font-medium text-slate-600">Kepala {schoolName}</p>
             </div>
-          </div>
-        </div>
+          </aside>
 
-        {/* KOLOM KANAN: TEKS SAMBUTAN */}
-       <div className="lg:col-span-8 lg:-mr-28">
-          <div className="pt-8 lg:pt-14">
-            <div className="text-justify text-base leading-relaxed text-slate-300 sm:text-lg">
-              {paragraphs.length > 0 ? (
-                <div className="space-y-6">
+          <article className="welcome-copy rounded-[1.5rem] border border-white/90 bg-white/90 px-6 py-8 shadow-[0_18px_45px_rgba(31,55,110,0.09)] sm:px-9 sm:py-9 lg:px-12 lg:py-8">
+            {paragraphs.length ? (
+              <div className="space-y-4 text-[0.98rem] leading-7 text-slate-600 sm:text-base">
+                {paragraphs.map((paragraph: string, index: number) => {
+                  const lower = paragraph.toLowerCase();
+                  const isGreeting = lower.includes("assalamu") || lower.includes("wassalamu");
+                  const isClosing = lower.includes("wassalamu");
+                  const isOpening = index === 0 && lower.startsWith("bismillah");
 
-                  {/* Kutipan Pembuka */}
-                  {quoteText && (
-                    <blockquote className="border-l-2 border-amber-400/50 pl-6 font-serif text-xl italic text-amber-100/90 sm:text-2xl">
-                      "{quoteText}"
-                    </blockquote>
-                  )}
-
-                  {/* Paragraf-paragraf Utama */}
-                  {mainParagraphs.map((para: string, idx: number) => {
-                    if (idx === 0) {
-                      return (
-                        <p
-                          key={idx}
-                          className="first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:text-5xl first-letter:font-bold first-letter:leading-[0.9] first-letter:text-amber-400"
-                        >
-                          {para}
-                        </p>
-                      );
-                    }
-
-                    const isClosing = para
-                      .toLowerCase()
-                      .includes("wassalamu");
-
-                    return (
-                      <p
-                        key={idx}
-                        className={
-                          isClosing
-                            ? "pt-2 font-semibold text-white"
-                            : ""
-                        }
-                      >
-                        {para}
-                      </p>
-                    );
-                  })}
-                </div>
-              ) : (
-                /* Tampilan Jika Database Masih Kosong */
-                <div className="py-12 text-center italic text-slate-500 lg:text-left">
-                  Teks sambutan kepala sekolah belum diisi.
-                </div>
-              )}
-            </div>
-          </div>
+                  return (
+                    <p
+                      key={`${index}-${paragraph.slice(0, 24)}`}
+                      className={[
+                        isGreeting ? "font-bold text-[#2149b5]" : "",
+                        isOpening ? "italic text-slate-500" : "",
+                        isClosing ? "pt-1 font-bold text-[#2149b5]" : "",
+                      ].join(" ")}
+                    >
+                      {paragraph}
+                    </p>
+                  );
+                })}
+              </div>
+            ) : (
+              <p className="py-12 text-slate-500 italic">Teks sambutan kepala sekolah belum diisi.</p>
+            )}
+          </article>
         </div>
       </div>
-    </main>
-  </div>
-);
+    </section>
+  );
 }

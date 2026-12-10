@@ -14,54 +14,29 @@ export default async function TkjUserPage() {
 
   const background = (
     <>
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-0 -z-20 bg-gradient-to-b from-[#0a1429] via-[#0b1322] to-[#05080f]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed left-1/2 top-[-20%] -z-10 h-[500px] w-[80%] -translate-x-1/2 rounded-full bg-cyan-500/5 blur-[120px]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed bottom-[-10%] right-[-10%] -z-10 h-[400px] w-[50%] rounded-full bg-indigo-700/5 blur-[120px]"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-0 -z-10 bg-repeat opacity-[0.04]"
-        style={{
-          backgroundImage: "url('/batik.png')",
-          backgroundSize: '600px auto',
-          maskImage:
-            'radial-gradient(ellipse 100% 80% at 50% 30%, black 20%, transparent 80%)',
-          WebkitMaskImage:
-            'radial-gradient(ellipse 100% 80% at 50% 30%, black 20%, transparent 80%)',
-        }}
-      />
+      <div aria-hidden="true" className="vision-decoration">
+        <span className="vision-orb vision-orb-top" />
+        <span className="vision-orb vision-orb-bottom" />
+        <span className="vision-dots vision-dots-top" />
+        <span className="vision-dots vision-dots-bottom" />
+      </div>
     </>
   )
 
   if (!major) {
     return (
-      <div className="relative isolate min-h-screen overflow-hidden bg-[#070d1c] font-sans text-slate-300 antialiased selection:bg-cyan-400/20 selection:text-cyan-100">
+      <div className="vision-page major-entry relative isolate min-h-screen overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 pt-18 pb-10 font-sans text-slate-700 antialiased sm:px-8 sm:pt-20 sm:pb-12 lg:px-12">
         {background}
-        <main className="relative z-10 mx-auto w-full max-w-5xl px-6 py-16 md:px-10 md:py-24">
-          <div className="mx-auto max-w-5xl px-4 py-2 text-center sm:px-6 lg:px-8">
-            <header className="mb-9">
-              <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-                <span className="h-px w-8 bg-amber-400/50" />
+        <main className="relative z-10 mx-auto w-full max-w-6xl px-1">
+          <div className="mx-auto max-w-6xl text-center">
+            <header className="major-entry-title mb-16 sm:mb-20">
+              <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
                 Konsentrasi Keahlian
-                <span className="h-px w-8 bg-amber-400/50" />
               </p>
-              <div className="mx-auto mt-5 w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 px-5 py-6 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 sm:py-7">
-                <h1
-                  className="text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl"
-                  style={{ fontFamily: 'var(--font-montserrat), sans-serif' }}
-                >
-                  TKJ
-                </h1>
-              </div>
-              <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
+              <h1 className="text-4xl font-bold tracking-tight text-[#171b25] sm:text-5xl lg:text-6xl" style={{ fontFamily: 'var(--font-montserrat), sans-serif' }}>
+                <span className="text-[#2149b5]">Teknik Komputer dan Jaringan</span>
+              </h1>
+              <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
                 Data konsentrasi keahlian ini belum tersedia.
               </p>
             </header>
@@ -79,16 +54,16 @@ export default async function TkjUserPage() {
   const customSections = parseCustomSections(major.custom_sections)
 
   const numberedList = (items: string[]) => (
-    <ul className="divide-y divide-white/10 border-y border-white/10">
+    <ul className="divide-y divide-[#e2e9f5] border-y border-[#dce5f3]">
       {items.map((item, index) => (
         <li
           key={`${index}-${item}`}
           className="grid grid-cols-[2.5rem_minmax(0,1fr)] gap-3 py-5 sm:grid-cols-[3rem_minmax(0,1fr)] sm:gap-4"
         >
-          <span className="pt-1 font-mono text-xs tracking-widest text-amber-400/75">
+          <span className="pt-1 font-mono text-xs tracking-widest text-[#3157a6]">
             {String(index + 1).padStart(2, '0')}
           </span>
-          <span className="text-sm leading-7 text-slate-400 sm:text-base">
+          <span className="text-sm leading-7 text-slate-600 sm:text-base">
             {item}
           </span>
         </li>
@@ -97,52 +72,45 @@ export default async function TkjUserPage() {
   )
 
   return (
-    <div className="relative isolate min-h-screen overflow-hidden bg-[#070d1c] font-sans text-slate-300 antialiased selection:bg-cyan-400/20 selection:text-cyan-100">
+    <div className="vision-page major-entry relative isolate min-h-screen overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 pt-18 pb-10 font-sans text-slate-700 antialiased sm:px-8 sm:pt-20 sm:pb-12 lg:px-12">
       {background}
-      <main className="relative z-10 mx-auto w-full max-w-5xl px-6 py-16 md:px-10 md:py-24">
-        <div className="mx-auto max-w-5xl px-4 py-2 sm:px-6 lg:px-8">
-          <header className="mb-9 text-center">
-            <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-              <span className="h-px w-8 bg-amber-400/50" />
+      <main className="relative z-10 mx-auto w-full max-w-6xl px-1">
+        <div className="mx-auto max-w-6xl">
+          <header className="major-entry-title mb-16 text-center sm:mb-20">
+            <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
               Konsentrasi Keahlian
-              <span className="h-px w-8 bg-amber-400/50" />
             </p>
-            <div className="mx-auto mt-5 w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 px-5 py-6 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 sm:py-7">
-              <h1
-                className="text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl"
-                style={{ fontFamily: 'var(--font-montserrat), sans-serif' }}
-              >
-                TKJ
-              </h1>
-            </div>
+            <h1 className="text-4xl font-bold tracking-tight text-[#171b25] sm:text-5xl lg:text-6xl" style={{ fontFamily: 'var(--font-montserrat), sans-serif' }}>
+              <span className="text-[#2149b5]">Teknik Komputer dan Jaringan</span>
+            </h1>
           </header>
 
-          <PhotoCarousel images={bannerImages} title="TKJ" />
+          <div className="major-entry-gallery">
+            <PhotoCarousel images={bannerImages} title="TKJ" theme="light" />
+          </div>
 
-          <div className="mx-auto max-w-3xl">
+          <div className="major-entry-content mx-auto max-w-3xl">
             {(major.graduate_competency || major.head_of_major) && (
               <section className="py-8 sm:py-10">
                 <div className="mb-6">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.24em] text-amber-400/80">
+                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3157a6]">
                     Profil Lulusan
                   </p>
-                  <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                  <h2 className="text-2xl font-bold tracking-tight text-[#172b68] sm:text-3xl">
                     Kompetensi Lulusan
                   </h2>
-                  <p className="mt-2 text-sm leading-6 text-slate-400">
-                    <span className="font-medium text-amber-300">
-                      TKJ
-                    </span>
+                  <p className="mt-2 text-sm leading-6 text-slate-600">
+                    <span className="font-medium text-[#2149b5]">TKJ</span>
                     {major.head_of_major && (
                       <>
-                        <span className="mx-2 text-slate-600">·</span>
+                        <span className="mx-2 text-slate-400">·</span>
                         Ketua Program Keahlian: {major.head_of_major}
                       </>
                     )}
                   </p>
                 </div>
                 {major.graduate_competency && (
-                  <p className="whitespace-pre-line text-sm leading-7 text-slate-400 sm:text-base">
+                  <p className="whitespace-pre-line text-sm leading-7 text-slate-600 sm:text-base">
                     {major.graduate_competency}
                   </p>
                 )}
@@ -150,17 +118,17 @@ export default async function TkjUserPage() {
             )}
 
             {major.job_opportunities && major.job_opportunities.length > 0 && (
-              <section className="border-t border-white/10 py-8 sm:py-10">
+              <section className="border-t border-[#dce5f3] py-8 sm:py-10">
                 <div className="mb-6">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.24em] text-amber-400/80">
+                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3157a6]">
                     Prospek Karier
                   </p>
-                  <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                  <h2 className="text-2xl font-bold tracking-tight text-[#172b68] sm:text-3xl">
                     Lapangan Kerja
                   </h2>
                 </div>
                 {major.job_intro && (
-                  <p className="mb-4 text-sm leading-7 text-slate-400 sm:text-base">
+                  <p className="mb-4 text-sm leading-7 text-slate-600 sm:text-base">
                     {major.job_intro}
                   </p>
                 )}
@@ -169,12 +137,12 @@ export default async function TkjUserPage() {
             )}
 
             {major.lab_facilities_list && major.lab_facilities_list.length > 0 && (
-              <section className="border-t border-white/10 py-8 sm:py-10">
+              <section className="border-t border-[#dce5f3] py-8 sm:py-10">
                 <div className="mb-6">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.24em] text-amber-400/80">
+                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3157a6]">
                     Sarana Praktik
                   </p>
-                  <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                  <h2 className="text-2xl font-bold tracking-tight text-[#172b68] sm:text-3xl">
                     Fasilitas Laboratorium
                   </h2>
                 </div>
@@ -183,12 +151,12 @@ export default async function TkjUserPage() {
             )}
 
             {major.advantages && major.advantages.length > 0 && (
-              <section className="border-t border-white/10 py-8 sm:py-10">
+              <section className="border-t border-[#dce5f3] py-8 sm:py-10">
                 <div className="mb-6">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.24em] text-amber-400/80">
+                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#3157a6]">
                     Mengapa TKJ
                   </p>
-                  <h2 className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                  <h2 className="text-2xl font-bold tracking-tight text-[#172b68] sm:text-3xl">
                     Keunggulan
                   </h2>
                 </div>
@@ -196,7 +164,7 @@ export default async function TkjUserPage() {
               </section>
             )}
 
-            <CustomSectionsDisplay sections={customSections} />
+            <CustomSectionsDisplay sections={customSections} theme="light" />
           </div>
         </div>
       </main>

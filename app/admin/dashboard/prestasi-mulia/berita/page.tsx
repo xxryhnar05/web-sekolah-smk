@@ -227,23 +227,23 @@ export default function AdminBeritaPage() {
   if (loading) {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-slate-400">
-        <Loader2 className="h-6 w-6 animate-spin text-amber-400" />
+        <Loader2 className="h-6 w-6 animate-spin text-blue-400" />
         <span className="ml-3 text-sm">Memuat data Admin Berita...</span>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <header className="relative isolate flex flex-col gap-4 overflow-hidden rounded-2xl bg-[#17231f] px-6 py-7 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:flex-row sm:items-center sm:justify-between sm:px-9 sm:py-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <header className="relative isolate flex flex-col gap-4 overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-7 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:flex-row sm:items-center sm:justify-between sm:px-9 sm:py-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="relative max-w-2xl">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300">
             Manajemen Konten
           </p>
           <h1 className="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl flex items-center gap-2">
-            <Newspaper className="h-7 w-7 text-amber-400" />
+            <Newspaper className="h-7 w-7 text-blue-400" />
             Kelola Berita Sekolah
           </h1>
           <p className="mt-1.5 text-xs text-white/65 sm:text-sm">
@@ -253,7 +253,7 @@ export default function AdminBeritaPage() {
 
         <button
           onClick={handleOpenAddModal}
-          className="inline-flex items-center gap-2 rounded-xl border border-amber-400/40 bg-gradient-to-r from-amber-500/20 via-amber-400/20 to-amber-500/20 px-4 py-2.5 text-xs font-bold text-amber-300 shadow-lg transition hover:border-amber-400 hover:bg-amber-400 hover:text-slate-950 shrink-0"
+          className="inline-flex items-center gap-2 rounded-xl border border-blue-400/40 bg-gradient-to-r from-blue-500/20 via-blue-400/20 to-blue-500/20 px-4 py-2.5 text-xs font-bold text-blue-300 shadow-lg transition hover:border-blue-400 hover:bg-blue-400 hover:text-slate-950 shrink-0"
         >
           <Plus className="h-4 w-4" />
           <span>Tambah Berita Baru</span>
@@ -285,7 +285,7 @@ export default function AdminBeritaPage() {
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Cari judul berita, penulis, atau isi..."
-          className="w-full rounded-xl border border-[#dedbd2] bg-white pl-10 pr-4 py-3 text-sm text-[#17231f] placeholder:text-slate-400 focus:border-[#bd9142] focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+          className="w-full rounded-xl border border-[#dce5f3] bg-white pl-10 pr-4 py-3 text-sm text-[#1c2e70] placeholder:text-slate-400 focus:border-[#3157bd] focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
         />
       </div>
 
@@ -295,14 +295,14 @@ export default function AdminBeritaPage() {
           {filteredItems.map((item) => (
             <div
               key={item.id}
-              className={`group flex flex-col justify-between rounded-2xl border overflow-hidden bg-white shadow-[0_8px_24px_rgba(40,51,46,0.045)] transition ${
+              className={`group flex flex-col justify-between rounded-2xl border overflow-hidden bg-white shadow-[0_8px_24px_rgba(31,55,120,0.045)] transition ${
                 item.is_active
-                  ? 'border-[#e3e0d8] hover:border-[#c99a42]'
-                  : 'border-[#e3e0d8] opacity-60'
+                  ? 'border-[#dce5f3] hover:border-[#3157bd]'
+                  : 'border-[#dce5f3] opacity-60'
               }`}
             >
               {/* Gambar Berita */}
-              <div className="relative h-48 w-full overflow-hidden border-b border-[#e3e0d8] bg-[#f2efe7]">
+              <div className="relative h-48 w-full overflow-hidden border-b border-[#dce5f3] bg-[#edf2ff]">
                 <img
                   src={item.image_url}
                   alt={item.title}
@@ -318,7 +318,7 @@ export default function AdminBeritaPage() {
               {/* Rincian Berita */}
               <div className="flex flex-1 flex-col justify-between space-y-3 bg-white p-4">
                 <div className="space-y-2">
-                <h3 className="text-sm font-bold text-[#17231f] line-clamp-2 group-hover:text-[#a57c31] transition-colors">
+                <h3 className="text-sm font-bold text-[#1c2e70] line-clamp-2 group-hover:text-[#2149b5] transition-colors">
                     {item.title}
                   </h3>
 
@@ -326,27 +326,27 @@ export default function AdminBeritaPage() {
                     {item.content}
                   </p>
 
-                  <div className="pt-2 space-y-1 text-xs text-slate-500 border-t border-[#e3e0d8]">
+                  <div className="pt-2 space-y-1 text-xs text-slate-500 border-t border-[#dce5f3]">
                     <p className="flex items-center gap-1.5">
-                      <User className="h-3.5 w-3.5 text-[#a57c31]" />
-                      <span>Pengunggah: <strong className="text-[#34443b]">{item.author_name}</strong></span>
+                      <User className="h-3.5 w-3.5 text-[#2149b5]" />
+                      <span>Pengunggah: <strong className="text-[#34435b]">{item.author_name}</strong></span>
                     </p>
                     <p className="flex items-center gap-1.5">
-                      <Calendar className="h-3.5 w-3.5 text-[#a57c31]" />
-                      <span>Tanggal: <strong className="text-[#34443b]">{new Date(item.upload_date).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</strong></span>
+                      <Calendar className="h-3.5 w-3.5 text-[#2149b5]" />
+                      <span>Tanggal: <strong className="text-[#34435b]">{new Date(item.upload_date).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</strong></span>
                     </p>
                   </div>
                 </div>
 
                 {/* Tombol Aksi */}
-                <div className="flex items-center justify-between pt-3 border-t border-[#e3e0d8]">
+                <div className="flex items-center justify-between pt-3 border-t border-[#dce5f3]">
                   <button
                     onClick={() => handleToggleActive(item.id, item.is_active)}
                     title={item.is_active ? 'Sembunyikan' : 'Tampilkan'}
                     className={`rounded-lg border p-1.5 transition ${
                       item.is_active
                         ? 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white'
-                        : 'border-[#dedbd2] bg-[#faf9f6] text-slate-500 hover:bg-slate-600 hover:text-white'
+                        : 'border-[#dce5f3] bg-[#f8faff] text-slate-500 hover:bg-slate-600 hover:text-white'
                     }`}
                   >
                     {item.is_active ? <Eye className="h-4 w-4" /> : <EyeOff className="h-4 w-4" />}
@@ -355,9 +355,9 @@ export default function AdminBeritaPage() {
                   <div className="flex items-center gap-2">
                     <button
                       onClick={() => handleOpenEditModal(item)}
-                      className="flex items-center gap-1 rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3 py-1.5 text-xs font-medium text-[#34443b] transition hover:border-[#bd9142] hover:bg-[#f5ecda]"
+                      className="flex items-center gap-1 rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3 py-1.5 text-xs font-medium text-[#34435b] transition hover:border-[#3157bd] hover:bg-[#edf2ff]"
                     >
-                      <Edit3 className="h-3.5 w-3.5 text-[#a57c31]" /> Edit
+                      <Edit3 className="h-3.5 w-3.5 text-[#2149b5]" /> Edit
                     </button>
                     <button
                       onClick={() => handleDelete(item.id, item.title)}
@@ -372,7 +372,7 @@ export default function AdminBeritaPage() {
           ))}
         </div>
       ) : (
-        <div className="rounded-2xl border border-dashed border-[#dedbd2] bg-[#faf9f6] py-12 text-center text-sm text-slate-500">
+        <div className="rounded-2xl border border-dashed border-[#dce5f3] bg-[#f8faff] py-12 text-center text-sm text-slate-500">
           Belum ada berita. Klik tombol &quot;Tambah Berita Baru&quot; di atas.
         </div>
       )}
@@ -380,15 +380,15 @@ export default function AdminBeritaPage() {
       {/* MODAL FORM CREATE / EDIT BERITA */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm animate-fadeIn">
-          <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl border border-[#dfcfaa] bg-white p-6 text-[#34443b] shadow-2xl">
-            <div className="flex items-center justify-between border-b border-[#e3e0d8] pb-4">
-              <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2">
-                <Newspaper className="h-5 w-5 text-[#a57c31]" />
+          <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl border border-[#dfcfaa] bg-white p-6 text-[#34435b] shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[#dce5f3] pb-4">
+              <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2">
+                <Newspaper className="h-5 w-5 text-[#2149b5]" />
                 {editingId ? 'Edit Berita Sekolah' : 'Tambah Berita Sekolah Baru'}
               </h2>
               <button
                 onClick={() => setIsModalOpen(false)}
-                className="rounded-lg bg-[#f2efe7] p-1.5 text-slate-500 transition hover:bg-[#e8e2d4] hover:text-[#17231f]"
+                className="rounded-lg bg-[#edf2ff] p-1.5 text-slate-500 transition hover:bg-[#e8e2d4] hover:text-[#1c2e70]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -411,7 +411,7 @@ export default function AdminBeritaPage() {
               </div>
             )}
 
-            <form onSubmit={handleSubmit} className="mt-4 space-y-4 [&_label]:text-[#34443b] [&_input:not([type=file])]:border-[#dedbd2] [&_input:not([type=file])]:bg-[#faf9f6] [&_input:not([type=file])]:text-[#17231f] [&_input:not([type=file])]:placeholder:text-slate-400 [&_input:not([type=file])]:focus:border-[#bd9142] [&_textarea]:border-[#dedbd2] [&_textarea]:bg-[#faf9f6] [&_textarea]:text-[#17231f] [&_textarea]:placeholder:text-slate-400 [&_textarea]:focus:border-[#bd9142]">
+            <form onSubmit={handleSubmit} className="mt-4 space-y-4 [&_label]:text-[#34435b] [&_input:not([type=file])]:border-[#dce5f3] [&_input:not([type=file])]:bg-[#f8faff] [&_input:not([type=file])]:text-[#1c2e70] [&_input:not([type=file])]:placeholder:text-slate-400 [&_input:not([type=file])]:focus:border-[#3157bd] [&_textarea]:border-[#dce5f3] [&_textarea]:bg-[#f8faff] [&_textarea]:text-[#1c2e70] [&_textarea]:placeholder:text-slate-400 [&_textarea]:focus:border-[#3157bd]">
               {/* Judul Berita */}
               <div>
                 <label className="mb-1 block text-xs font-semibold text-slate-300">
@@ -423,7 +423,7 @@ export default function AdminBeritaPage() {
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="Contoh: Pembukaan Kegiatan Pondok Ramadan 1448 H"
-                  className="w-full rounded-xl border border-white/10 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-amber-400/60 focus:outline-none"
+                  className="w-full rounded-xl border border-white/10 bg-slate-950 px-3.5 py-2.5 text-sm text-white focus:border-blue-400/60 focus:outline-none"
                 />
               </div>
 
@@ -433,8 +433,8 @@ export default function AdminBeritaPage() {
                   Foto Utama Berita
                 </label>
                 <div className="space-y-3">
-                  <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-white/10 bg-slate-950 p-4 hover:border-amber-400/50 transition">
-                    <Upload className="h-6 w-6 text-amber-400 mb-1" />
+                  <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-white/10 bg-slate-950 p-4 hover:border-blue-400/50 transition">
+                    <Upload className="h-6 w-6 text-blue-400 mb-1" />
                     <span className="text-xs font-semibold text-slate-300">
                       {uploading ? 'Mengunggah foto...' : 'Pilih Foto Berita (JPG, PNG, WEBP)'}
                     </span>
@@ -467,7 +467,7 @@ export default function AdminBeritaPage() {
                     value={authorName}
                     onChange={(e) => setAuthorName(e.target.value)}
                     placeholder="Contoh: Admin Redaksi / Tim Jurnalistik"
-                    className="w-full rounded-xl border border-white/10 bg-slate-950 px-3.5 py-2.5 text-xs text-white focus:border-amber-400/60 focus:outline-none"
+                    className="w-full rounded-xl border border-white/10 bg-slate-950 px-3.5 py-2.5 text-xs text-white focus:border-blue-400/60 focus:outline-none"
                   />
                 </div>
 
@@ -480,7 +480,7 @@ export default function AdminBeritaPage() {
                     required
                     value={uploadDate}
                     onChange={(e) => setUploadDate(e.target.value)}
-                    className="w-full rounded-xl border border-white/10 bg-slate-950 px-3.5 py-2.5 text-xs text-white focus:border-amber-400/60 focus:outline-none"
+                    className="w-full rounded-xl border border-white/10 bg-slate-950 px-3.5 py-2.5 text-xs text-white focus:border-blue-400/60 focus:outline-none"
                   />
                 </div>
               </div>
@@ -496,20 +496,20 @@ export default function AdminBeritaPage() {
                   value={content}
                   onChange={(e) => setContent(e.target.value)}
                   placeholder="Tuliskan lengkap artikel atau isi narasi berita di sini..."
-                  className="w-full rounded-xl border border-white/10 bg-slate-950 p-3.5 text-sm text-white placeholder-slate-600 focus:border-amber-400/60 focus:outline-none font-sans leading-relaxed"
+                  className="w-full rounded-xl border border-white/10 bg-slate-950 p-3.5 text-sm text-white placeholder-slate-600 focus:border-blue-400/60 focus:outline-none font-sans leading-relaxed"
                 />
               </div>
 
               {/* Toggle Status */}
-              <div className="flex items-center justify-between rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-3">
-                <span className="text-xs font-semibold text-[#34443b]">Tampilkan di Halaman User?</span>
+              <div className="flex items-center justify-between rounded-xl border border-[#dce5f3] bg-[#f8faff] p-3">
+                <span className="text-xs font-semibold text-[#34435b]">Tampilkan di Halaman User?</span>
                 <button
                   type="button"
                   onClick={() => setIsActive(!isActive)}
                   className={`rounded-lg border px-3 py-1 text-xs font-bold transition ${
                     isActive
                       ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
-                      : 'border-[#dedbd2] bg-white text-slate-500'
+                      : 'border-[#dce5f3] bg-white text-slate-500'
                   }`}
                 >
                   {isActive ? 'Aktif (Tampil)' : 'Sembunyi'}
@@ -517,18 +517,18 @@ export default function AdminBeritaPage() {
               </div>
 
               {/* Action Buttons */}
-              <div className="flex justify-end gap-2 border-t border-[#e3e0d8] pt-4">
+              <div className="flex justify-end gap-2 border-t border-[#dce5f3] pt-4">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="rounded-xl border border-[#dedbd2] px-4 py-2 text-xs font-semibold text-slate-600 transition hover:border-[#bd9142] hover:text-[#17231f]"
+                  className="rounded-xl border border-[#dce5f3] px-4 py-2 text-xs font-semibold text-slate-600 transition hover:border-[#3157bd] hover:text-[#1c2e70]"
                 >
                   Batal
                 </button>
                 <button
                   type="submit"
                   disabled={saving || uploading}
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-5 py-2.5 text-xs font-semibold text-[#17231f] shadow-[0_4px_12px_rgba(201,154,66,0.25)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] disabled:cursor-wait disabled:opacity-50"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-5 py-2.5 text-xs font-semibold text-[#1c2e70] shadow-[0_4px_12px_rgba(49,87,189,0.25)] transition hover:from-[#6c88dc] hover:to-[#5577d5] disabled:cursor-wait disabled:opacity-50"
                 >
                   {saving ? (
                     <>

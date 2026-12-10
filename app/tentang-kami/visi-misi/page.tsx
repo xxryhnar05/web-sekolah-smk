@@ -21,81 +21,56 @@ export default async function VisiMisiPage() {
   const motto = profile?.motto?.trim();
 
   return (
-    <main className="mx-auto max-w-7xl px-6 pt-0 pb-8 lg:px-8">
-      <div className="mb-7 text-center">
-        <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-          <span className="h-px w-8 bg-amber-400/50" />
-          Tentang Kami &bull; {schoolName}
-          <span className="h-px w-8 bg-amber-400/50" />
-        </p>
+    <section className="vision-page relative left-1/2 -my-16 min-h-screen w-screen -translate-x-1/2 overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 pt-18 pb-10 text-slate-700 sm:px-8 sm:pt-20 sm:pb-12 lg:px-12 md:-my-24">
+      <div aria-hidden="true" className="vision-decoration">
+        <span className="vision-orb vision-orb-top" />
+        <span className="vision-orb vision-orb-bottom" />
+        <span className="vision-dots vision-dots-top" />
+        <span className="vision-dots vision-dots-bottom" />
       </div>
 
-      <div className="mb-4 flex justify-center">
-        <div className="w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 p-5 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 md:p-7">
-          <h1 className="text-center text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-            Visi &amp; Misi
+      <main className="relative z-10 mx-auto max-w-6xl">
+        <header className="mb-16 text-center sm:mb-20">
+          <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
+            Tentang Kami
+          </p>
+          <h1 className="text-3xl font-bold tracking-tight text-[#171b25] sm:text-4xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+            Visi <span className="text-[#2149b5]">&amp; Misi</span>
           </h1>
-        </div>
-      </div>
+          <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
+            Arah dan nilai yang menjadi landasan {schoolName}.
+          </p>
+        </header>
 
-      <div className="mt-24 grid grid-cols-1 items-start gap-12 sm:mt-28 lg:mx-auto lg:max-w-6xl lg:translate-x-6 lg:grid-cols-12 lg:gap-10">
-        <section className="grid grid-cols-1 items-start gap-6 lg:col-span-12 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400/80">
-              01 &nbsp; Visi Sekolah
-            </p>
-          </div>
-          <div className="text-base leading-relaxed text-slate-300 sm:text-lg lg:col-span-8 lg:pl-8">
+        <div className="vision-list">
+          <section className="vision-card">
+            <p className="vision-label">01 <span>Visi Sekolah</span></p>
             {profile?.vision ? (
-              <blockquote className="border-l-2 border-amber-400/50 pl-6 font-serif text-xl italic leading-relaxed text-amber-100/90 sm:text-2xl">
-                &ldquo;{profile.vision}&rdquo;
-              </blockquote>
+              <blockquote className="vision-quote">&ldquo;{profile.vision}&rdquo;</blockquote>
             ) : (
-              <p className="italic text-slate-500">
-                Visi sekolah belum diisi di database.
-              </p>
+              <p className="vision-empty">Visi sekolah belum diisi di database.</p>
             )}
-          </div>
-        </section>
+          </section>
 
-        <section className="mt-16 grid grid-cols-1 items-start gap-9 border-t border-slate-700/50 pt-12 lg:col-span-12 lg:mt-7 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400/80">
-              02 &nbsp; Misi Sekolah
-            </p>
-          </div>
-          <div className="text-base leading-relaxed text-slate-300 sm:text-lg lg:col-span-8 lg:pl-8">
+          <section className="vision-card">
+            <p className="vision-label">02 <span>Misi Sekolah</span></p>
             {mission ? (
-              <blockquote className="whitespace-pre-line border-l-2 border-amber-400/50 pl-6 font-serif text-xl italic leading-relaxed text-amber-100/90 sm:text-2xl">
-                {mission}
-              </blockquote>
+              <blockquote className="vision-quote whitespace-pre-line">{mission}</blockquote>
             ) : (
-              <p className="italic text-slate-500">
-                Misi sekolah belum diisi di database.
-              </p>
+              <p className="vision-empty">Misi sekolah belum diisi di database.</p>
             )}
-          </div>
-        </section>
+          </section>
 
-        <section className="mt-16 grid grid-cols-1 items-start gap-9 border-t border-slate-700/50 pt-12 lg:col-span-12 lg:mt-7 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400/80">
-              03 &nbsp; Motto Sekolah
-            </p>
-          </div>
-          <div className="text-base leading-relaxed text-slate-300 sm:text-lg lg:col-span-8 lg:pl-8">
+          <section className="vision-card">
+            <p className="vision-label">03 <span>Motto Sekolah</span></p>
             {motto ? (
-              <blockquote className="border-l-2 border-amber-400/50 pl-6 font-serif text-xl italic leading-relaxed text-amber-100/90 sm:text-2xl">
-                &ldquo;{motto}&rdquo;
-              </blockquote>
+              <blockquote className="vision-quote">&ldquo;{motto}&rdquo;</blockquote>
             ) : (
-              <p className="italic text-slate-500">
-                Motto sekolah belum diisi di database.
-              </p>
+              <p className="vision-empty">Motto sekolah belum diisi di database.</p>
             )}
-          </div>
-        </section>
-      </div>
-    </main>
+          </section>
+        </div>
+      </main>
+    </section>
   );
 }

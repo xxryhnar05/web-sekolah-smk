@@ -46,7 +46,7 @@ export default function Footer() {
           </h2>
           <ul className="mt-5 space-y-3">
             <li>
-              <Link className={footerLinkClass} href="/prestasi-mulia/warta-mulia">
+              <Link className={footerLinkClass} href="/info-mutu/cakrawala-mutu">
                 Prestasi
               </Link>
             </li>

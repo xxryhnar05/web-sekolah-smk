@@ -254,39 +254,39 @@ export default function AdminFasilitasGroupPage() {
   if (loadingData) {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-slate-500">
-        <Loader2 className="h-6 w-6 animate-spin text-[#bd9142]" />
+        <Loader2 className="h-6 w-6 animate-spin text-[#3157bd]" />
         <span className="ml-3 text-sm">Memuat data Sarana &amp; Prasarana...</span>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#17231f] px-6 py-8 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-8 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="max-w-xl">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300"><span className="h-px w-6 bg-amber-300" /> Manajemen Sarana Sekolah</p>
+          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300"><span className="h-px w-6 bg-blue-300" /> Manajemen Sarana Sekolah</p>
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Sarana &amp; Prasarana</h1>
           <p className="mt-3 max-w-md text-sm leading-6 text-white/65">Kelompokkan fasilitas sekolah dan unggah foto dokumentasinya untuk ditampilkan pada halaman publik.</p>
         </div>
         <div className="mt-7 border-t border-white/10 pt-5 lg:mt-0 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/45">Area pengelolaan</p>
           <div className="flex min-h-14 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.05] px-4 py-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#c99a42]/15 text-amber-300"><Upload className="h-4 w-4" /></span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3157bd]/15 text-blue-300"><Upload className="h-4 w-4" /></span>
             <span><span className="block text-xs font-medium text-white/85">Dokumentasi fasilitas</span><span className="mt-1 block text-[11px] text-white/45">Konten halaman publik</span></span>
           </div>
         </div>
       </section>
 
-      <section className="overflow-hidden rounded-2xl border border-[#e3e0d8] bg-white shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-        <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 overflow-hidden border-b border-[#e3e0d8] bg-gradient-to-r from-[#faf9f6] via-white to-[#faf9f6] px-5 py-5 sm:px-7 lg:px-8">
+      <section className="overflow-hidden rounded-2xl border border-[#dce5f3] bg-white shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+        <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 overflow-hidden border-b border-[#dce5f3] bg-gradient-to-r from-[#f8faff] via-white to-[#f8faff] px-5 py-5 sm:px-7 lg:px-8">
           <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 w-64 bg-[url('/batik2.png')] bg-[length:240px_auto] bg-right bg-no-repeat opacity-[0.07]" />
           <div className="relative flex items-center gap-3.5">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#17231f] text-amber-300 shadow-[0_4px_12px_rgba(23,35,31,0.2)]"><Compass className="h-4 w-4" /></span>
-            <div><h2 className="text-sm font-semibold tracking-tight text-[#17231f]">Daftar Bab Fasilitas</h2><p className="mt-0.5 text-xs text-slate-500">Kelola deskripsi dan dokumentasi foto fasilitas.</p></div>
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#1c2e70] text-blue-300 shadow-[0_4px_12px_rgba(28,46,112,0.2)]"><Compass className="h-4 w-4" /></span>
+            <div><h2 className="text-sm font-semibold tracking-tight text-[#1c2e70]">Daftar Bab Fasilitas</h2><p className="mt-0.5 text-xs text-slate-500">Kelola deskripsi dan dokumentasi foto fasilitas.</p></div>
           </div>
-          <button onClick={handleOpenAddModal} className="relative inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-4 py-2.5 text-xs font-semibold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.25)] transition hover:from-[#dcb472] hover:to-[#d3aa5d]">
+          <button onClick={handleOpenAddModal} className="relative inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-4 py-2.5 text-xs font-semibold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.25)] transition hover:from-[#6c88dc] hover:to-[#5577d5]">
             <Plus className="h-4 w-4" /><span>Buat Bab Fasilitas Baru</span>
           </button>
         </div>
@@ -315,11 +315,11 @@ export default function AdminFasilitasGroupPage() {
           {facilities.map((group) => (
             <div
               key={group.id}
-              className="rounded-xl border border-[#e3e0d8] bg-white p-5 shadow-sm transition hover:border-[#c99a42]/50 hover:bg-[#faf9f6]/70"
+              className="rounded-xl border border-[#dce5f3] bg-white p-5 shadow-sm transition hover:border-[#3157bd]/50 hover:bg-[#f8faff]/70"
             >
-              <div className="flex flex-col gap-3 border-b border-[#e3e0d8] pb-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex flex-col gap-3 border-b border-[#dce5f3] pb-4 sm:flex-row sm:items-center sm:justify-between">
                 <div>
-                  <h3 className="text-lg font-semibold text-[#17231f]">{group.title || 'Tanpa Judul'}</h3>
+                  <h3 className="text-lg font-semibold text-[#1c2e70]">{group.title || 'Tanpa Judul'}</h3>
                   {group.description && (
                     <p className="mt-1 text-xs text-slate-500">{group.description}</p>
                   )}
@@ -328,9 +328,9 @@ export default function AdminFasilitasGroupPage() {
                 <div className="flex items-center gap-2">
                   <button
                     onClick={() => handleOpenEditModal(group)}
-                    className="flex items-center gap-1 rounded-lg border border-[#dedbd2] bg-white px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:border-[#bd9142] hover:text-[#17231f]"
+                    className="flex items-center gap-1 rounded-lg border border-[#dce5f3] bg-white px-3 py-1.5 text-xs font-medium text-slate-600 transition hover:border-[#3157bd] hover:text-[#1c2e70]"
                   >
-                    <Edit3 className="h-3.5 w-3.5 text-[#a57c31]" /> Kelola / Tambah Foto
+                    <Edit3 className="h-3.5 w-3.5 text-[#2149b5]" /> Kelola / Tambah Foto
                   </button>
                   <button
                     onClick={() => handleDeleteGroup(group.id, group.title)}
@@ -348,7 +348,7 @@ export default function AdminFasilitasGroupPage() {
                     {group.facility_photos.map((p) => (
                       <div
                         key={p.id}
-                        className="relative aspect-[4/3] overflow-hidden rounded-xl border border-[#e3e0d8] bg-[#f2efe7]"
+                        className="relative aspect-[4/3] overflow-hidden rounded-xl border border-[#dce5f3] bg-[#edf2ff]"
                       >
                         <img
                           src={p.photo_url}
@@ -368,7 +368,7 @@ export default function AdminFasilitasGroupPage() {
           ))}
         </div>
       ) : (
-        <div className="mx-5 my-6 rounded-xl border border-dashed border-[#dedbd2] bg-[#faf9f6] py-12 text-center text-sm text-slate-500 sm:mx-7 lg:mx-8">
+        <div className="mx-5 my-6 rounded-xl border border-dashed border-[#dce5f3] bg-[#f8faff] py-12 text-center text-sm text-slate-500 sm:mx-7 lg:mx-8">
           Belum ada Bab Sarana &amp; Prasarana. Klik &quot;Buat Bab Fasilitas Baru&quot; untuk memulai.
         </div>
       )}
@@ -377,15 +377,15 @@ export default function AdminFasilitasGroupPage() {
 
       {/* MODAL DIALOG (CREATE / EDIT BAB) */}
       {isModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#17231f]/70 p-4 backdrop-blur-sm animate-fadeIn">
-          <div className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-2xl">
-            <div className="flex items-center justify-between border-b border-[#e3e0d8] pb-4">
-              <h2 className="text-base font-semibold text-[#17231f]">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1c2e70]/70 p-4 backdrop-blur-sm animate-fadeIn">
+          <div className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[#dce5f3] pb-4">
+              <h2 className="text-base font-semibold text-[#1c2e70]">
                 {editingId ? 'Edit Bab / Kelola Foto Fasilitas' : 'Buat Bab Fasilitas Baru'}
               </h2>
               <button
                 onClick={() => setIsModalOpen(false)}
-                className="rounded-lg bg-[#f2efe7] p-1.5 text-slate-500 transition hover:bg-[#e8e3d6] hover:text-[#17231f]"
+                className="rounded-lg bg-[#edf2ff] p-1.5 text-slate-500 transition hover:bg-[#e8e3d6] hover:text-[#1c2e70]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -411,7 +411,7 @@ export default function AdminFasilitasGroupPage() {
 
             <form onSubmit={handleSubmit} className="mt-4 space-y-5">
               <div>
-                <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                   Judul Bab Fasilitas
                 </label>
                 <input
@@ -420,12 +420,12 @@ export default function AdminFasilitasGroupPage() {
                   value={title || ''}
                   onChange={(e) => setTitle(e.target.value)}
                   placeholder="Contoh: Armada Antar Jemput / Mutia Exhibition Center"
-                  className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                   Deskripsi Singkat Bab
                 </label>
                 <textarea
@@ -433,19 +433,19 @@ export default function AdminFasilitasGroupPage() {
                   value={description || ''}
                   onChange={(e) => setDescription(e.target.value)}
                   placeholder="Contoh: Dokumentasi layanan transportasi sekolah..."
-                  className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] p-3 text-sm text-[#17231f] placeholder:text-slate-400 focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] p-3 text-sm text-[#1c2e70] placeholder:text-slate-400 focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
               {/* FOTO YANG SUDAH TER-UPLOAD */}
               {editingId && existingPhotos.length > 0 && (
-                <div className="space-y-2 border-t border-[#e3e0d8] pt-3">
-                  <label className="block text-xs font-semibold text-[#34443b]">
+                <div className="space-y-2 border-t border-[#dce5f3] pt-3">
+                  <label className="block text-xs font-semibold text-[#34435b]">
                     Foto Tersimpan Dalam Bab Ini ({existingPhotos.length})
                   </label>
                   <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
                     {existingPhotos.map((photo) => (
-                      <div key={photo.id} className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-[#e3e0d8] bg-[#f2efe7]">
+                      <div key={photo.id} className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-[#dce5f3] bg-[#edf2ff]">
                         <img src={photo.photo_url} alt="Foto" className="h-full w-full object-cover" />
                         <button
                           type="button"
@@ -461,16 +461,16 @@ export default function AdminFasilitasGroupPage() {
               )}
 
               {/* UPLOAD MULTIPLE FOTO BARU DARI KOMPUTER */}
-              <div className="space-y-2 border-t border-[#e3e0d8] pt-3">
-                <label className="block text-xs font-semibold text-[#34443b]">
+              <div className="space-y-2 border-t border-[#dce5f3] pt-3">
+                <label className="block text-xs font-semibold text-[#34435b]">
                   Tambah Foto Baru (Pilih Banyak File Sekaligus)
                 </label>
                 <label
                   htmlFor="multiple_photos_input"
-                  className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dedbd2] bg-[#faf9f6] p-5 transition hover:border-[#bd9142] hover:bg-white"
+                  className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dce5f3] bg-[#f8faff] p-5 transition hover:border-[#3157bd] hover:bg-white"
                 >
-                  <Upload className="mb-1 h-6 w-6 text-[#a57c31]" />
-                  <span className="text-xs font-medium text-[#34443b]">
+                  <Upload className="mb-1 h-6 w-6 text-[#2149b5]" />
+                  <span className="text-xs font-medium text-[#34435b]">
                     Klik untuk memilih foto dari komputer
                   </span>
                   <span className="text-[10px] text-slate-500">Bisa memilih beberapa file foto sekaligus</span>
@@ -487,12 +487,12 @@ export default function AdminFasilitasGroupPage() {
                 {/* Preview Foto Baru yang Akan Diunggah */}
                 {previewUrls.length > 0 && (
                   <div className="mt-3 space-y-2">
-                      <p className="text-xs font-semibold text-[#a57c31]">
+                      <p className="text-xs font-semibold text-[#2149b5]">
                       Foto Baru Akan Diunggah ({previewUrls.length}):
                     </p>
                     <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
                       {previewUrls.map((url, idx) => (
-                        <div key={idx} className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-[#dfcfaa] bg-[#f2efe7]">
+                        <div key={idx} className="group relative aspect-[4/3] overflow-hidden rounded-xl border border-[#dfcfaa] bg-[#edf2ff]">
                           <img src={url} alt="Preview" className="h-full w-full object-cover" />
                           <button
                             type="button"
@@ -509,18 +509,18 @@ export default function AdminFasilitasGroupPage() {
               </div>
 
               {/* Action Buttons */}
-              <div className="flex justify-end gap-2 border-t border-[#e3e0d8] pt-3">
+              <div className="flex justify-end gap-2 border-t border-[#dce5f3] pt-3">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="rounded-xl border border-[#dedbd2] px-4 py-2 text-xs font-semibold text-slate-500 transition hover:bg-[#faf9f6] hover:text-[#17231f]"
+                  className="rounded-xl border border-[#dce5f3] px-4 py-2 text-xs font-semibold text-slate-500 transition hover:bg-[#f8faff] hover:text-[#1c2e70]"
                 >
                   Batal
                 </button>
                 <button
                   type="submit"
                   disabled={saving || uploading}
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-5 py-2 text-xs font-semibold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.25)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] disabled:cursor-wait disabled:opacity-50"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-5 py-2 text-xs font-semibold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.25)] transition hover:from-[#6c88dc] hover:to-[#5577d5] disabled:cursor-wait disabled:opacity-50"
                 >
                   {saving || uploading ? (
                     <>

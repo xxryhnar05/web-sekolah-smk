@@ -35,19 +35,32 @@ export default async function TataUsahaPage() {
   });
 
   return (
-    <div className="mx-auto w-full px-4 py-2 font-sans text-slate-300 antialiased sm:px-6 lg:px-8">
-      <header className="mb-9 text-center">
-        <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-          <span className="h-px w-8 bg-amber-400/50" /> Tenaga Kependidikan <span className="h-px w-8 bg-amber-400/50" />
+    <section className="vision-page relative left-1/2 -my-16 min-h-screen w-screen -translate-x-1/2 overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 pt-18 pb-10 text-slate-700 sm:px-8 sm:pt-20 sm:pb-12 lg:px-12 md:-my-24">
+      <div aria-hidden="true" className="vision-decoration">
+        <span className="vision-orb vision-orb-top" />
+        <span className="vision-orb vision-orb-bottom" />
+        <span className="vision-dots vision-dots-top" />
+        <span className="vision-dots vision-dots-bottom" />
+      </div>
+      <div aria-hidden="true" className="teacher-decoration">
+        <span className="teacher-ring teacher-ring-outer" />
+        <span className="teacher-ring teacher-ring-inner" />
+        <span className="teacher-diamond" />
+      </div>
+      <div className="relative z-10 mx-auto max-w-7xl">
+      <header className="mb-12 text-center sm:mb-16">
+        <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
+          Tenaga Kependidikan
         </p>
-        <div className="mx-auto mt-5 w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 px-5 py-6 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 sm:py-7">
-          <h1 className="text-center text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>Tata Usaha</h1>
-        </div>
-        <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
+        <h1 className="text-4xl font-bold tracking-tight text-[#171b25] sm:text-5xl lg:text-6xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+          Tata <span className="text-[#2149b5]">Usaha</span>
+        </h1>
+        <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
           Tim staf administrasi dan pelayanan yang mendukung kelancaran administrasi akademik sekolah.
         </p>
       </header>
-      <StaffDirectory staff={staff} emptyMessage="Data tata usaha belum tersedia di database." />
-    </div>
+      <StaffDirectory staff={staff} emptyMessage="Data tata usaha belum tersedia di database." layout="profile-cards" />
+      </div>
+    </section>
   );
 }

@@ -20,52 +20,38 @@ export default async function EkstrakurikulerPage() {
   const extraList: ExtracurricularItem[] = extras || [];
 
   return (
-    <main className="mx-auto max-w-screen-2xl px-6 pt-0 pb-8 lg:px-8 font-sans text-slate-300 antialiased">
-      {/* Header Elegan dengan Aksen Emas */}
-      <div className="mb-7 text-center">
-        <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-          <span className="h-px w-8 bg-amber-400/50"></span>
+    <section className="vision-page relative left-1/2 -my-16 min-h-screen w-screen -translate-x-1/2 overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 py-10 text-slate-700 sm:px-8 sm:py-12 lg:px-12 md:-my-24">
+      <div aria-hidden="true" className="vision-decoration">
+        <span className="vision-orb vision-orb-top" />
+        <span className="vision-orb vision-orb-bottom" />
+        <span className="vision-dots vision-dots-top" />
+        <span className="vision-dots vision-dots-bottom" />
+      </div>
+      <main className="relative z-10 mx-auto max-w-screen-2xl">
+      <header className="mb-3 text-center sm:mb-4">
+        <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
           Pengembangan Diri
-          <span className="h-px w-8 bg-amber-400/50"></span>
         </p>
-      </div>
+        <h1 className="text-4xl font-bold tracking-tight text-[#171b25] sm:text-5xl lg:text-6xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+          <span className="text-[#2149b5]">Ekstrakurikuler</span>
+        </h1>
+      </header>
 
-      <div className="mb-4 flex justify-center">
-        <div className="w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 p-5 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 md:p-7">
-          <h1 className="text-center text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-            Ekstrakurikuler
-          </h1>
-        </div>
-      </div>
-
-      <p className="mx-auto mt-6 mb-2 max-w-2xl text-center text-sm leading-relaxed text-slate-400 sm:text-base">
+      <p className="mx-auto mb-14 max-w-2xl text-center text-sm leading-relaxed text-slate-600 sm:mb-16 sm:text-base">
         Wadah pengembangan bakat, minat, kreativitas, serta potensi
         kepemimpinan siswa di luar kegiatan akademis.
       </p>
 
       {/* Grid Layout Ekstrakurikuler */}
       {extraList.length > 0 ? (
-        <div className="mt-16 grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-2 2xl:grid-cols-3">
-          {extraList.map((item: ExtracurricularItem, index) => {
-            const isLastItem = index === extraList.length - 1;
-            const lastItemLayout = isLastItem
-              ? [
-                  extraList.length % 2 === 1
-                    ? "sm:col-span-2 sm:w-1/2 sm:justify-self-center"
-                    : "",
-                  extraList.length % 3 === 1
-                    ? "2xl:col-span-3 2xl:w-1/3 2xl:justify-self-center"
-                    : "2xl:col-span-1 2xl:w-full 2xl:justify-self-stretch",
-                ].join(" ")
-              : "";
-
-            return (
+        <div className="production-unit-grid mt-16">
+          {extraList.map((item: ExtracurricularItem) => (
               <article
                 key={item.id}
-                className={`group flex flex-col ${lastItemLayout}`}
+                className="group mx-auto flex w-full max-w-[26rem] flex-col"
               >
                 {/* Foto / Logo di Atas - Tanpa Card, Ukuran Seragam, Sudut Lengkung */}
-                <div className="mb-6 aspect-4/3 w-full overflow-hidden rounded-xl">
+                <div className="mb-6 aspect-4/3 w-full overflow-hidden rounded-xl border border-[#dce5f3] bg-white shadow-[0_8px_24px_rgba(31,55,110,0.06)]">
                   {item.logo_url ? (
                     <img
                       src={item.logo_url}
@@ -74,7 +60,7 @@ export default async function EkstrakurikulerPage() {
                     />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center">
-                      <span className="text-6xl font-bold text-amber-300/80 transition-colors group-hover:text-amber-300">
+                      <span className="text-6xl font-bold text-[#3157a6]/70 transition-colors group-hover:text-[#2149b5]">
                         {item.name.charAt(0)}
                       </span>
                     </div>
@@ -83,12 +69,12 @@ export default async function EkstrakurikulerPage() {
 
                 {/* Konten Teks di Bawah */}
                 <div className="flex flex-1 flex-col">
-                  <h3 className="text-xl font-bold text-white transition-colors group-hover:text-amber-300">
+                  <h3 className="text-xl font-bold text-[#172b68] transition-colors group-hover:text-[#3157a6]">
                     {item.name}
                   </h3>
 
                   {item.schedule && (
-                    <p className="mt-2 flex items-center gap-2 text-xs font-medium text-amber-400/90">
+                    <p className="mt-2 flex items-center gap-2 text-xs font-medium text-[#3157a6]">
                       <svg
                         className="h-4 w-4 shrink-0"
                         fill="none"
@@ -108,7 +94,7 @@ export default async function EkstrakurikulerPage() {
 
                   {/* Deskripsi */}
                   {item.description && (
-                    <p className="mt-4 text-sm leading-relaxed text-slate-400">
+                    <p className="mt-4 text-sm leading-relaxed text-slate-600">
                       {item.description}
                     </p>
                   )}
@@ -116,25 +102,25 @@ export default async function EkstrakurikulerPage() {
                   {/* Pembina (Dorong ke bawah agar selalu sejajar) */}
                   {item.supervisor && (
                     <div className="mt-auto pt-6">
-                      <p className="border-t border-slate-700/50 pt-3 text-xs text-slate-500">
+                      <p className="border-t border-[#dce5f3] pt-3 text-xs text-slate-500">
                         Pembina{" "}
-                        <span className="text-slate-300">
-                          Â· {item.supervisor}
+                        <span className="text-slate-700">
+                          &bull; {item.supervisor}
                         </span>
                       </p>
                     </div>
                   )}
                 </div>
               </article>
-            );
-          })}
+          ))}
         </div>
       ) : (
         /* Fallback Jika Data di Supabase Masih Kosong */
-        <div className="py-16 text-center text-slate-500 italic">
+        <div className="py-16 text-center text-slate-600 italic">
           Data ekstrakurikuler belum dimasukkan di database.
         </div>
       )}
-    </main>
+      </main>
+    </section>
   );
 }

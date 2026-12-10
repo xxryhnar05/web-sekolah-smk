@@ -236,13 +236,13 @@ export default function AdminSnbpPage() {
   )
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#17231f] px-6 py-8 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-8 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="max-w-xl">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300">
-            <span className="h-px w-6 bg-amber-300" /> Kuliah
+          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300">
+            <span className="h-px w-6 bg-blue-300" /> Kuliah
           </p>
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
             Informasi SNBP
@@ -258,7 +258,7 @@ export default function AdminSnbpPage() {
           </p>
           <div className="flex min-h-14 items-center justify-between gap-3 rounded-lg border border-white/10 bg-white/[0.05] px-4 py-3">
             <span className="flex min-w-0 items-center gap-3">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#c99a42]/15 text-amber-300">
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#3157bd]/15 text-blue-300">
                 <GraduationCap className="h-4 w-4" />
               </span>
               <span>
@@ -271,7 +271,7 @@ export default function AdminSnbpPage() {
             <button
               type="button"
               onClick={handleOpenAddModal}
-              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-3 py-2 text-[11px] font-semibold text-[#17231f] shadow-sm transition hover:from-[#dcb472] hover:to-[#d3aa5d]"
+              className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-3 py-2 text-[11px] font-semibold text-[#1c2e70] shadow-sm transition hover:from-[#6c88dc] hover:to-[#5577d5]"
             >
               <Plus className="h-3.5 w-3.5" />
               Tambah
@@ -298,15 +298,15 @@ export default function AdminSnbpPage() {
         </div>
       )}
 
-      <section className="w-full overflow-hidden rounded-2xl border border-[#e3e0d8] bg-white shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-        <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 overflow-hidden border-b border-[#e3e0d8] bg-gradient-to-r from-[#faf9f6] via-white to-[#faf9f6] px-5 py-5 sm:px-7 lg:px-8">
+      <section className="w-full overflow-hidden rounded-2xl border border-[#dce5f3] bg-white shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+        <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 overflow-hidden border-b border-[#dce5f3] bg-gradient-to-r from-[#f8faff] via-white to-[#f8faff] px-5 py-5 sm:px-7 lg:px-8">
           <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 w-64 bg-[url('/batik2.png')] bg-[length:240px_auto] bg-right bg-no-repeat opacity-[0.07]" />
           <div className="relative flex items-center gap-3.5">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#17231f] text-amber-300 shadow-[0_4px_12px_rgba(23,35,31,0.2)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#1c2e70] text-blue-300 shadow-[0_4px_12px_rgba(28,46,112,0.2)]">
               <GraduationCap className="h-4 w-4" />
             </span>
             <div>
-              <h2 className="text-sm font-semibold tracking-tight text-[#17231f]">
+              <h2 className="text-sm font-semibold tracking-tight text-[#1c2e70]">
                 Daftar Informasi SNBP
               </h2>
               <p className="mt-0.5 text-xs text-slate-500">
@@ -314,8 +314,8 @@ export default function AdminSnbpPage() {
               </p>
             </div>
           </div>
-          <span className="relative inline-flex items-center gap-2 rounded-full border border-[#dfcfaa] bg-[#fbf8f0] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#785e2d]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#c99a42]" />
+          <span className="relative inline-flex items-center gap-2 rounded-full border border-[#dfcfaa] bg-[#f4f7ff] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#2149b5]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#3157bd]" />
             {sections.filter((section) => section.is_active).length} Aktif
           </span>
         </div>
@@ -329,13 +329,13 @@ export default function AdminSnbpPage() {
               onChange={(event) => setSearchQuery(event.target.value)}
               placeholder="Cari judul bab atau isi teks SNBP..."
               aria-label="Cari informasi SNBP"
-              className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] py-2.5 pl-10 pr-4 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+              className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] py-2.5 pl-10 pr-4 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
             />
           </div>
 
       {loading ? (
-        <div className="flex min-h-48 items-center justify-center rounded-xl border border-[#e3e0d8] bg-[#faf9f6]/70 text-sm text-slate-500">
-          <Loader2 className="h-5 w-5 animate-spin text-[#bd9142]" />
+        <div className="flex min-h-48 items-center justify-center rounded-xl border border-[#dce5f3] bg-[#f8faff]/70 text-sm text-slate-500">
+          <Loader2 className="h-5 w-5 animate-spin text-[#3157bd]" />
           <span className="ml-3">Memuat data Admin SNBP...</span>
         </div>
       ) : filteredSections.length > 0 ? (
@@ -343,22 +343,22 @@ export default function AdminSnbpPage() {
           {filteredSections.map((sec) => (
             <article
               key={sec.id}
-              className={`group relative flex flex-col justify-between overflow-hidden rounded-xl border bg-white shadow-[0_3px_12px_rgba(40,51,46,0.035)] transition hover:border-[#cbb783] hover:shadow-[0_8px_20px_rgba(40,51,46,0.07)] ${
+              className={`group relative flex flex-col justify-between overflow-hidden rounded-xl border bg-white shadow-[0_3px_12px_rgba(31,55,120,0.035)] transition hover:border-[#cbb783] hover:shadow-[0_8px_20px_rgba(31,55,120,0.07)] ${
                 sec.is_active
-                  ? 'border-[#e3e0d8]'
-                  : 'border-[#e3e0d8] opacity-65'
+                  ? 'border-[#dce5f3]'
+                  : 'border-[#dce5f3] opacity-65'
               }`}
             >
               <div className="flex flex-col gap-4 p-4 sm:flex-row sm:items-start sm:justify-between sm:p-5">
                 <div className="min-w-0 flex-1 space-y-3">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-md border border-[#dfcfaa] bg-[#fbf8f0] px-2.5 py-1 font-mono text-[10px] font-semibold text-[#785e2d]">
+                    <span className="rounded-md border border-[#dfcfaa] bg-[#f4f7ff] px-2.5 py-1 font-mono text-[10px] font-semibold text-[#2149b5]">
                       Urutan #{sec.order_index}
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-md border border-[#e3e0d8] bg-[#faf9f6] px-2.5 py-1 text-[10px] text-slate-600">
-                      {sec.content_type === 'paragraph' && <AlignLeft className="h-3 w-3 text-[#a57c31]" />}
-                      {sec.content_type === 'bullet' && <List className="h-3 w-3 text-[#a57c31]" />}
-                      {sec.content_type === 'number' && <ListOrdered className="h-3 w-3 text-[#a57c31]" />}
+                    <span className="inline-flex items-center gap-1.5 rounded-md border border-[#dce5f3] bg-[#f8faff] px-2.5 py-1 text-[10px] text-slate-600">
+                      {sec.content_type === 'paragraph' && <AlignLeft className="h-3 w-3 text-[#2149b5]" />}
+                      {sec.content_type === 'bullet' && <List className="h-3 w-3 text-[#2149b5]" />}
+                      {sec.content_type === 'number' && <ListOrdered className="h-3 w-3 text-[#2149b5]" />}
                       <span className="capitalize">{sec.content_type}</span>
                     </span>
                     <span className={`rounded-md border px-2.5 py-1 text-[10px] font-semibold ${sec.is_active ? 'border-emerald-200 bg-emerald-50 text-emerald-700' : 'border-slate-200 bg-slate-100 text-slate-500'}`}>
@@ -366,7 +366,7 @@ export default function AdminSnbpPage() {
                     </span>
                   </div>
 
-                  <h3 className="text-sm font-semibold text-[#17231f]">
+                  <h3 className="text-sm font-semibold text-[#1c2e70]">
                     {sec.title}
                   </h3>
 
@@ -375,7 +375,7 @@ export default function AdminSnbpPage() {
                   </p>
                 </div>
 
-                <div className="flex shrink-0 items-center justify-end gap-2 border-t border-[#eeece6] pt-3 sm:border-0 sm:pt-0">
+                <div className="flex shrink-0 items-center justify-end gap-2 border-t border-[#e8eef8] pt-3 sm:border-0 sm:pt-0">
                   <button
                     type="button"
                     onClick={() => void handleToggleActive(sec)}
@@ -388,7 +388,7 @@ export default function AdminSnbpPage() {
                     className={`rounded-lg border p-1.5 transition ${
                       sec.is_active
                         ? 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:border-emerald-500 hover:bg-emerald-500 hover:text-white'
-                        : 'border-[#e3e0d8] bg-[#faf9f6] text-slate-500 hover:border-[#bd9142] hover:text-[#785e2d]'
+                        : 'border-[#dce5f3] bg-[#f8faff] text-slate-500 hover:border-[#3157bd] hover:text-[#2149b5]'
                     }`}
                   >
                     {sec.is_active ? <Eye className="h-4 w-4" /> : <EyeOff className="h-4 w-4" />}
@@ -396,9 +396,9 @@ export default function AdminSnbpPage() {
                   <button
                     type="button"
                     onClick={() => handleOpenEditModal(sec)}
-                    className="flex items-center gap-1.5 rounded-lg border border-[#e3e0d8] bg-[#faf9f6] px-3 py-2 text-xs font-medium text-slate-600 transition hover:border-[#bd9142] hover:text-[#785e2d]"
+                    className="flex items-center gap-1.5 rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3 py-2 text-xs font-medium text-slate-600 transition hover:border-[#3157bd] hover:text-[#2149b5]"
                   >
-                    <Edit3 className="h-3.5 w-3.5 text-[#a57c31]" /> Edit
+                    <Edit3 className="h-3.5 w-3.5 text-[#2149b5]" /> Edit
                   </button>
                   <button
                     type="button"
@@ -413,7 +413,7 @@ export default function AdminSnbpPage() {
           ))}
         </div>
       ) : (
-        <div className="rounded-xl border border-dashed border-[#d9d5ca] bg-[#faf9f6]/70 py-12 text-center text-sm text-slate-500">
+        <div className="rounded-xl border border-dashed border-[#d9d5ca] bg-[#f8faff]/70 py-12 text-center text-sm text-slate-500">
           {searchQuery
             ? 'Tidak ada bab SNBP yang cocok dengan pencarian.'
             : 'Belum ada bab informasi SNBP. Klik "Tambah Bab Informasi" untuk memulai.'}
@@ -423,14 +423,14 @@ export default function AdminSnbpPage() {
       </section>
 
       {isModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#17231f]/65 p-4 backdrop-blur-sm">
-          <div className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-2xl">
-            <div className="flex items-center justify-between border-b border-[#e3e0d8] pb-4">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1c2e70]/65 p-4 backdrop-blur-sm">
+          <div className="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[#dce5f3] pb-4">
               <div className="flex items-center gap-3">
-                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+                <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
                   <GraduationCap className="h-4 w-4" />
                 </span>
-                <h2 className="text-base font-bold text-[#17231f]">
+                <h2 className="text-base font-bold text-[#1c2e70]">
                   {editingId ? 'Edit Bab Informasi SNBP' : 'Tambah Bab Informasi SNBP'}
                 </h2>
               </div>
@@ -438,7 +438,7 @@ export default function AdminSnbpPage() {
                 type="button"
                 onClick={() => setIsModalOpen(false)}
                 aria-label="Tutup formulir"
-                className="rounded-lg bg-[#f3f2ee] p-1.5 text-slate-500 transition hover:bg-[#e9f0eb] hover:text-[#17231f]"
+                className="rounded-lg bg-[#f5f7fc] p-1.5 text-slate-500 transition hover:bg-[#edf2ff] hover:text-[#1c2e70]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -459,7 +459,7 @@ export default function AdminSnbpPage() {
                   value={title}
                   onChange={(event) => setTitle(event.target.value)}
                   placeholder="Contoh: Apa Itu SNBP? / Persyaratan Umum SNBP:"
-                  className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
@@ -477,7 +477,7 @@ export default function AdminSnbpPage() {
                     onChange={(event) =>
                       setContentType(event.target.value as ContentType)
                     }
-                    className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                    className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                   >
                     <option value="paragraph">Teks Paragraf Biasa</option>
                     <option value="bullet">Poin Bullet (Enter = Poin Baru)</option>
@@ -500,7 +500,7 @@ export default function AdminSnbpPage() {
                     onChange={(event) =>
                       setOrderIndex(Number(event.target.value))
                     }
-                    className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 font-mono text-sm text-[#17231f] transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                    className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 font-mono text-sm text-[#1c2e70] transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                   />
                 </div>
               </div>
@@ -519,12 +519,12 @@ export default function AdminSnbpPage() {
                   value={content}
                   onChange={(event) => setContent(event.target.value)}
                   placeholder="Tuliskan isi bab di sini. Jika memilih Bullet atau Nomor, tekan Enter untuk membuat poin baris baru..."
-                  className="w-full resize-y rounded-lg border border-[#dedbd2] bg-[#faf9f6] p-3.5 text-sm leading-6 text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full resize-y rounded-lg border border-[#dce5f3] bg-[#f8faff] p-3.5 text-sm leading-6 text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
-              <div className="flex items-center justify-between rounded-xl border border-[#e3e0d8] bg-[#faf9f6]/70 p-4">
-                <span className="text-xs font-semibold text-[#17231f]">Tampilkan di Halaman User?</span>
+              <div className="flex items-center justify-between rounded-xl border border-[#dce5f3] bg-[#f8faff]/70 p-4">
+                <span className="text-xs font-semibold text-[#1c2e70]">Tampilkan di Halaman User?</span>
                 <button
                   type="button"
                   onClick={() => setIsActive((active) => !active)}
@@ -538,18 +538,18 @@ export default function AdminSnbpPage() {
                 </button>
               </div>
 
-              <div className="flex justify-end gap-2 border-t border-[#e3e0d8] pt-4">
+              <div className="flex justify-end gap-2 border-t border-[#dce5f3] pt-4">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="rounded-lg border border-[#e3e0d8] bg-white px-4 py-2.5 text-xs font-semibold text-slate-600 transition hover:bg-[#faf9f6]"
+                  className="rounded-lg border border-[#dce5f3] bg-white px-4 py-2.5 text-xs font-semibold text-slate-600 transition hover:bg-[#f8faff]"
                 >
                   Batal
                 </button>
                 <button
                   type="submit"
                   disabled={saving}
-                  className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-5 py-2.5 text-xs font-semibold text-[#17231f] shadow-sm transition hover:from-[#dcb472] hover:to-[#d3aa5d] disabled:cursor-wait disabled:opacity-60"
+                  className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-5 py-2.5 text-xs font-semibold text-[#1c2e70] shadow-sm transition hover:from-[#6c88dc] hover:to-[#5577d5] disabled:cursor-wait disabled:opacity-60"
                 >
                   {saving ? (
                     <>

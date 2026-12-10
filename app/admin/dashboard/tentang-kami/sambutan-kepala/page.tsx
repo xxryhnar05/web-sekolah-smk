@@ -157,50 +157,50 @@ export default function SambutanKepalaPage() {
   if (loadingData) {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-slate-500">
-        <Loader2 className="h-6 w-6 animate-spin text-[#bd9142]" />
+        <Loader2 className="h-6 w-6 animate-spin text-[#3157bd]" />
         <span className="ml-3 text-sm">Memuat data sambutan...</span>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#17231f] px-6 py-8 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-8 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="max-w-xl">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300"><span className="h-px w-6 bg-amber-300" /> Tentang Kami</p>
+          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300"><span className="h-px w-6 bg-blue-300" /> Tentang Kami</p>
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Sambutan Kepala Sekolah</h1>
           <p className="mt-3 max-w-md text-sm leading-6 text-white/65">Perbarui nama, foto, dan teks sambutan yang ditampilkan pada website sekolah.</p>
         </div>
         <div className="mt-7 border-t border-white/10 pt-5 lg:mt-0 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/45">Area pengelolaan</p>
           <div className="flex min-h-14 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.05] px-4 py-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#c99a42]/15 text-amber-300"><User className="h-4 w-4" /></span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3157bd]/15 text-blue-300"><User className="h-4 w-4" /></span>
             <span><span className="block text-xs font-medium text-white/85">Profil sekolah</span><span className="mt-1 block text-[11px] text-white/45">Konten halaman publik</span></span>
           </div>
         </div>
       </section>
 
       {/* ===== Form Container ===== */}
-      <div className="w-full overflow-hidden rounded-2xl border border-[#e3e0d8] bg-white shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
+      <div className="w-full overflow-hidden rounded-2xl border border-[#dce5f3] bg-white shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
         {/* Header Formulir */}
-        <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 overflow-hidden border-b border-[#e3e0d8] bg-gradient-to-r from-[#faf9f6] via-white to-[#faf9f6] px-5 py-5 sm:px-7 lg:px-8">
+        <div className="relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 overflow-hidden border-b border-[#dce5f3] bg-gradient-to-r from-[#f8faff] via-white to-[#f8faff] px-5 py-5 sm:px-7 lg:px-8">
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-y-0 right-0 w-64 bg-[url('/batik2.png')] bg-[length:240px_auto] bg-right bg-no-repeat opacity-[0.07]"
           />
           <div className="relative flex items-center gap-3.5">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#17231f] text-amber-300 shadow-[0_4px_12px_rgba(23,35,31,0.2)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#1c2e70] text-blue-300 shadow-[0_4px_12px_rgba(28,46,112,0.2)]">
               <PenLine className="h-4 w-4" />
             </span>
             <div>
-              <h2 className="text-sm font-semibold tracking-tight text-[#17231f]">Formulir Sambutan</h2>
+              <h2 className="text-sm font-semibold tracking-tight text-[#1c2e70]">Formulir Sambutan</h2>
               <p className="mt-0.5 text-xs text-slate-500">Perubahan langsung tampil di halaman publik setelah disimpan.</p>
             </div>
           </div>
-          <span className="relative inline-flex items-center gap-2 rounded-full border border-[#dfcfaa] bg-[#fbf8f0] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#785e2d]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#c99a42]" />
+          <span className="relative inline-flex items-center gap-2 rounded-full border border-[#dfcfaa] bg-[#f4f7ff] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#2149b5]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#3157bd]" />
             Profil Sekolah
           </span>
         </div>
@@ -225,13 +225,13 @@ export default function SambutanKepalaPage() {
           )}
 
           <div className="grid items-stretch gap-6 xl:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
-            <section className="space-y-5 rounded-xl border border-[#e3e0d8] bg-[#faf9f6]/70 p-4 sm:p-6">
+            <section className="space-y-5 rounded-xl border border-[#dce5f3] bg-[#f8faff]/70 p-4 sm:p-6">
               <div className="flex items-start gap-3">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
                   <User className="h-4 w-4" />
                 </span>
                 <div>
-                  <h3 className="text-sm font-semibold text-[#17231f]">Identitas Kepala Sekolah</h3>
+                  <h3 className="text-sm font-semibold text-[#1c2e70]">Identitas Kepala Sekolah</h3>
                   <p className="mt-1 text-xs leading-relaxed text-slate-500">
                     Atur nama yang ditampilkan dan foto profil untuk halaman sambutan.
                   </p>
@@ -258,7 +258,7 @@ export default function SambutanKepalaPage() {
                     value={headmasterName}
                     onChange={(e) => setHeadmasterName(e.target.value)}
                     placeholder="Contoh: H. Ahmad Dahlan, M.Pd."
-                    className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] py-3 pl-10 pr-4 text-sm font-medium text-[#17231f] placeholder:font-normal placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                    className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] py-3 pl-10 pr-4 text-sm font-medium text-[#1c2e70] placeholder:font-normal placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                   />
                 </div>
               </div>
@@ -270,13 +270,13 @@ export default function SambutanKepalaPage() {
                     Foto Kepala Sekolah
                   </label>
                   {/* Toggle Opsi Upload atau URL */}
-                  <div className="flex w-fit rounded-lg border border-[#e3e0d8] bg-[#f3f2ee] p-1 text-xs">
+                  <div className="flex w-fit rounded-lg border border-[#dce5f3] bg-[#f5f7fc] p-1 text-xs">
                     <button
                       type="button"
                       onClick={() => setUploadMode('file')}
                       className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 font-medium transition ${
                         uploadMode === 'file'
-                          ? 'border border-[#dfcfaa] bg-white text-[#785e2d] shadow-sm'
+                          ? 'border border-[#dfcfaa] bg-white text-[#2149b5] shadow-sm'
                           : 'border border-transparent text-slate-500 hover:text-slate-800'
                       }`}
                     >
@@ -287,7 +287,7 @@ export default function SambutanKepalaPage() {
                       onClick={() => setUploadMode('url')}
                       className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 font-medium transition ${
                         uploadMode === 'url'
-                          ? 'border border-[#dfcfaa] bg-white text-[#785e2d] shadow-sm'
+                          ? 'border border-[#dfcfaa] bg-white text-[#2149b5] shadow-sm'
                           : 'border border-transparent text-slate-500 hover:text-slate-800'
                       }`}
                     >
@@ -301,20 +301,20 @@ export default function SambutanKepalaPage() {
                     <div className="space-y-2.5">
                       <label
                         htmlFor="photo_file"
-                        className="group flex cursor-pointer items-center gap-3.5 rounded-xl border-2 border-dashed border-[#d9d5ca] bg-[#faf9f6] p-4 transition hover:border-[#bd9142]/70 hover:bg-[#fbf8f0]"
+                        className="group flex cursor-pointer items-center gap-3.5 rounded-xl border-2 border-dashed border-[#d9d5ca] bg-[#f8faff] p-4 transition hover:border-[#3157bd]/70 hover:bg-[#f4f7ff]"
                       >
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31] transition group-hover:bg-[#c99a42] group-hover:text-white">
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5] transition group-hover:bg-[#3157bd] group-hover:text-white">
                           <Upload className="h-4 w-4" />
                         </span>
                         <span className="min-w-0 flex-1">
-                          <span className="block text-xs font-semibold text-slate-700 transition group-hover:text-[#785e2d]">
+                          <span className="block text-xs font-semibold text-slate-700 transition group-hover:text-[#2149b5]">
                             Klik untuk memilih foto dari perangkat
                           </span>
                           <span className="mt-1 block text-[11px] text-slate-400">
                             PNG, JPG, JPEG, WEBP &middot; Maksimal 5 MB
                           </span>
                         </span>
-                        <span className="hidden shrink-0 rounded-lg border border-[#dedbd2] bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500 shadow-sm transition group-hover:border-[#dfcfaa] group-hover:text-[#785e2d] sm:block">
+                        <span className="hidden shrink-0 rounded-lg border border-[#dce5f3] bg-white px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wide text-slate-500 shadow-sm transition group-hover:border-[#dfcfaa] group-hover:text-[#2149b5] sm:block">
                           Pilih File
                         </span>
                         <input
@@ -326,14 +326,14 @@ export default function SambutanKepalaPage() {
                         />
                       </label>
                       {selectedFile && (
-                        <div className="flex items-center gap-2.5 rounded-lg border border-[#dfcfaa] bg-[#fbf8f0] px-3 py-2.5">
-                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[#c99a42]/15 text-[#a57c31]">
+                        <div className="flex items-center gap-2.5 rounded-lg border border-[#dfcfaa] bg-[#f4f7ff] px-3 py-2.5">
+                          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-[#3157bd]/15 text-[#2149b5]">
                             <ImageIcon className="h-3.5 w-3.5" />
                           </span>
-                          <p className="min-w-0 flex-1 truncate text-xs font-medium text-[#785e2d]">
+                          <p className="min-w-0 flex-1 truncate text-xs font-medium text-[#2149b5]">
                             {selectedFile.name}
                           </p>
-                          <span className="shrink-0 text-[10px] font-semibold tabular-nums text-[#a57c31]">
+                          <span className="shrink-0 text-[10px] font-semibold tabular-nums text-[#2149b5]">
                             {(selectedFile.size / (1024 * 1024)).toFixed(2)} MB
                           </span>
                         </div>
@@ -351,7 +351,7 @@ export default function SambutanKepalaPage() {
                           value={headmasterPhotoUrl}
                           onChange={(e) => setHeadmasterPhotoUrl(e.target.value)}
                           placeholder="https://alamat-foto.jpg"
-                          className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] py-3 pl-10 pr-4 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                          className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] py-3 pl-10 pr-4 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                         />
                       </div>
                       <p className="text-[11px] leading-relaxed text-slate-400">
@@ -365,12 +365,12 @@ export default function SambutanKepalaPage() {
             </section>
 
             {/* Input Textarea Sambutan Kepala Sekolah */}
-            <section className="flex flex-col gap-3 rounded-xl border border-[#e3e0d8] bg-white p-4 sm:p-6">
+            <section className="flex flex-col gap-3 rounded-xl border border-[#dce5f3] bg-white p-4 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <label
                     htmlFor="welcome_speech"
-                    className="block text-sm font-semibold text-[#17231f]"
+                    className="block text-sm font-semibold text-[#1c2e70]"
                   >
                     Isi Teks Sambutan
                   </label>
@@ -378,7 +378,7 @@ export default function SambutanKepalaPage() {
                     Tulis pesan yang akan dibaca pengunjung pada halaman sekolah.
                   </p>
                 </div>
-                <span className="rounded-full border border-[#e3e0d8] bg-[#faf9f6] px-2.5 py-1 text-[10px] font-medium tabular-nums text-slate-500">
+                <span className="rounded-full border border-[#dce5f3] bg-[#f8faff] px-2.5 py-1 text-[10px] font-medium tabular-nums text-slate-500">
                   {welcomeSpeech.length} karakter
                 </span>
               </div>
@@ -389,13 +389,13 @@ export default function SambutanKepalaPage() {
                 value={welcomeSpeech}
                 onChange={(e) => setWelcomeSpeech(e.target.value)}
                 placeholder="Tuliskan kata sambutan kepala sekolah di sini..."
-                className="min-h-80 w-full flex-1 resize-y rounded-lg border border-[#dedbd2] bg-[#faf9f6] p-4 text-sm leading-7 text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="min-h-80 w-full flex-1 resize-y rounded-lg border border-[#dce5f3] bg-[#f8faff] p-4 text-sm leading-7 text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </section>
           </div>
 
           {/* Footer Aksi */}
-          <div className="flex flex-col-reverse items-stretch gap-3 border-t border-[#e3e0d8] pt-6 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col-reverse items-stretch gap-3 border-t border-[#dce5f3] pt-6 sm:flex-row sm:items-center sm:justify-between">
             <p className="flex items-center gap-1.5 text-[11px] text-slate-400">
               <Info className="h-3.5 w-3.5 shrink-0" />
               Data tersimpan ke tabel <span className="font-mono text-slate-500">school_profiles</span>.
@@ -403,7 +403,7 @@ export default function SambutanKepalaPage() {
             <button
               type="submit"
               disabled={saving || uploadingImage}
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-6 py-3 text-sm font-semibold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.35)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] hover:shadow-[0_8px_20px_rgba(201,154,66,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#bd9142] active:scale-[0.98] disabled:cursor-wait disabled:opacity-50 disabled:shadow-none disabled:active:scale-100"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-6 py-3 text-sm font-semibold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.35)] transition hover:from-[#6c88dc] hover:to-[#5577d5] hover:shadow-[0_8px_20px_rgba(49,87,189,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3157bd] active:scale-[0.98] disabled:cursor-wait disabled:opacity-50 disabled:shadow-none disabled:active:scale-100"
             >
               {saving || uploadingImage ? (
                 <>

@@ -53,10 +53,10 @@ export default function CustomSectionsEditor({
   }
 
   return (
-    <section className="space-y-5 rounded-xl border border-[#e3e0d8] bg-[#faf9f6]/70 p-4 sm:p-6">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#e3e0d8] pb-4">
-        <div className="flex items-center gap-2 text-sm font-semibold text-[#17231f]">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+    <section className="space-y-5 rounded-xl border border-[#dce5f3] bg-[#f8faff]/70 p-4 sm:p-6">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#dce5f3] pb-4">
+        <div className="flex items-center gap-2 text-sm font-semibold text-[#1c2e70]">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
             <Layers className="h-4 w-4" />
           </span>
           Sub-bab Tambahan
@@ -64,7 +64,7 @@ export default function CustomSectionsEditor({
         <button
           type="button"
           onClick={handleAddSection}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-[#dfcfaa] bg-[#fbf8f0] px-3 py-2 text-xs font-semibold text-[#785e2d] transition hover:border-[#bd9142] hover:bg-[#f5ecda] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#bd9142]"
+          className="inline-flex items-center gap-1.5 rounded-lg border border-[#dfcfaa] bg-[#f4f7ff] px-3 py-2 text-xs font-semibold text-[#2149b5] transition hover:border-[#3157bd] hover:bg-[#edf2ff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3157bd]"
         >
           <Plus className="h-3.5 w-3.5" />
           Tambah Sub-bab Baru
@@ -80,7 +80,7 @@ export default function CustomSectionsEditor({
           {sections.map((section, index) => (
             <article
               key={section.id}
-              className="relative space-y-4 rounded-xl border border-[#e3e0d8] bg-white p-4 sm:p-5"
+              className="relative space-y-4 rounded-xl border border-[#dce5f3] bg-white p-4 sm:p-5"
             >
               <button
                 type="button"
@@ -107,7 +107,7 @@ export default function CustomSectionsEditor({
                       handleUpdateSection(section.id, 'title', event.target.value)
                     }
                     placeholder="Contoh: Mitra Industri"
-                    className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                    className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                   />
                 </div>
 
@@ -128,7 +128,7 @@ export default function CustomSectionsEditor({
                         event.target.value as CustomSectionType,
                       )
                     }
-                    className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3 py-2.5 text-sm text-[#17231f] transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                    className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3 py-2.5 text-sm text-[#1c2e70] transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                   >
                     {sectionTypes.map(({ value, label }) => (
                       <option key={value} value={value}>
@@ -158,7 +158,7 @@ export default function CustomSectionsEditor({
                       ? 'Tuliskan isi paragraf di sini...'
                       : 'Tulis satu poin per baris...'
                   }
-                  className="w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] p-3.5 text-sm leading-7 text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] p-3.5 text-sm leading-7 text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
                 {section.type !== 'paragraph' && (
                   <p className="mt-1.5 text-xs text-slate-500">

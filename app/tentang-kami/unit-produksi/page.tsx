@@ -18,35 +18,34 @@ export default async function UnitProduksiPage() {
   const unitList: ProductionUnitItem[] = units || [];
 
   return (
-    <main className="mx-auto max-w-screen-2xl px-6 pt-0 pb-8 lg:px-8 font-sans text-slate-300 antialiased">
-      {/* Header Elegan dengan Aksen Emas */}
-      <div className="mb-7 text-center">
-        <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-amber-400/80">
-          <span className="h-px w-8 bg-amber-400/50"></span>
+    <section className="vision-page relative left-1/2 -my-16 min-h-screen w-screen -translate-x-1/2 overflow-hidden bg-gradient-to-br from-[#f7faff] via-white to-[#edf3ff] px-5 pt-18 pb-10 text-slate-700 sm:px-8 sm:pt-20 sm:pb-12 lg:px-12 md:-my-24">
+      <div aria-hidden="true" className="vision-decoration">
+        <span className="vision-orb vision-orb-top" />
+        <span className="vision-orb vision-orb-bottom" />
+        <span className="vision-dots vision-dots-top" />
+        <span className="vision-dots vision-dots-bottom" />
+      </div>
+      <main className="relative z-10 mx-auto max-w-screen-2xl">
+      <header className="mb-3 text-center sm:mb-4">
+        <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2149b5] sm:text-xs">
           Tentang Kami
-          <span className="h-px w-8 bg-amber-400/50"></span>
         </p>
-      </div>
+        <h1 className="text-4xl font-bold tracking-tight text-[#171b25] sm:text-5xl lg:text-6xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
+          Unit Produksi <span className="text-[#2149b5]">&amp; Teaching Factory</span>
+        </h1>
+      </header>
 
-      <div className="mb-4 flex justify-center">
-        <div className="w-full max-w-4xl rounded-2xl border border-amber-400/25 bg-gradient-to-r from-slate-900/90 via-slate-800/90 to-slate-900/90 p-5 shadow-[0_24px_50px_rgba(0,0,0,0.18)] ring-1 ring-white/5 md:p-7">
-          <h1 className="text-center text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-5xl" style={{ fontFamily: "var(--font-montserrat), sans-serif" }}>
-            Unit Produksi &amp; Teaching Factory
-          </h1>
-        </div>
-      </div>
-
-      <p className="mx-auto mt-6 mb-2 max-w-2xl text-center text-sm leading-relaxed text-slate-400 sm:text-base">
+      <p className="mx-auto mb-16 max-w-2xl text-center text-sm leading-relaxed text-slate-600 sm:mb-20 sm:text-base">
         Wadah kewirausahaan dan layanan jasa/produk berbasis kompetensi
         keahlian siswa yang dikelola secara profesional.
       </p>
 
       {/* Grid Layout Unit Produksi */}
       {unitList.length > 0 ? (
-        <div className="mt-13 grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-2 2xl:grid-cols-3">
+        <div className="production-unit-grid">
           {unitList.map((unit: ProductionUnitItem) => (
             <article key={unit.id} className="group flex flex-col">
-              <div className="aspect-4/3 w-full overflow-hidden rounded-xl bg-slate-900/40 border border-amber-400/20 shadow-xl transition-all duration-300 hover:border-amber-400/50">
+              <div className="aspect-4/3 w-full overflow-hidden rounded-xl border border-[#dce5f3] bg-white shadow-[0_8px_24px_rgba(31,55,110,0.07)] transition-all duration-300 hover:border-[#9aafe0]">
                 {unit.image_url ? (
                   <a
                     href={`https://wa.me/6287710335352?text=${encodeURIComponent(
@@ -55,7 +54,7 @@ export default async function UnitProduksiPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Hubungi WhatsApp untuk ${unit.title}`}
-                    className="block h-full w-full cursor-pointer focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-amber-400"
+                    className="block h-full w-full cursor-pointer focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#3157d5]"
                   >
                     <img
                       src={unit.image_url}
@@ -64,9 +63,9 @@ export default async function UnitProduksiPage() {
                     />
                   </a>
                 ) : (
-                  <div className="flex h-full w-full flex-col items-center justify-center p-6 text-slate-500">
+                  <div className="flex h-full w-full flex-col items-center justify-center bg-[#f3f6fc] p-6 text-slate-500">
                     <svg
-                      className="h-12 w-12 stroke-1 text-slate-600"
+                      className="h-12 w-12 stroke-1 text-slate-400"
                       fill="none"
                       viewBox="0 0 24 24"
                       stroke="currentColor"
@@ -84,17 +83,18 @@ export default async function UnitProduksiPage() {
                   </div>
                 )}
               </div>
-              <h3 className="mt-3 text-base font-semibold leading-snug text-white transition-colors group-hover:text-amber-300">
+              <h3 className="mt-3 text-base font-semibold leading-snug text-[#172b68] transition-colors group-hover:text-[#3157a6]">
                 {unit.title}
               </h3>
             </article>
           ))}
         </div>
       ) : (
-        <div className="py-16 text-center text-slate-500 italic">
+        <div className="py-16 text-center text-slate-600 italic">
           Data unit produksi sekolah belum dimasukkan di database.
         </div>
       )}
-    </main>
+      </main>
+    </section>
   );
 }

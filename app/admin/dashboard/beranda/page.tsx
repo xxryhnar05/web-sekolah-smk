@@ -478,20 +478,20 @@ export default function AdminBerandaPage() {
   if (loading) {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-slate-500">
-        <Loader2 className="h-6 w-6 animate-spin text-[#a57c31]" />
+        <Loader2 className="h-6 w-6 animate-spin text-[#2149b5]" />
         <span className="ml-3 text-sm">Memuat pengaturan beranda...</span>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#17231f] px-6 py-8 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-8 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="max-w-xl">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300">
-            <span className="h-px w-6 bg-amber-300" /> Manajemen Tampilan Utama
+          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300">
+            <span className="h-px w-6 bg-blue-300" /> Manajemen Tampilan Utama
           </p>
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Kelola Halaman Beranda</h1>
           <p className="mt-3 max-w-lg text-sm leading-6 text-white/65">
@@ -501,7 +501,7 @@ export default function AdminBerandaPage() {
         <div className="mt-7 border-t border-white/10 pt-5 lg:mt-0 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/45">Area pengelolaan</p>
           <div className="flex min-h-14 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.05] px-4 py-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#c99a42]/15 text-amber-300">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3157bd]/15 text-blue-300">
               <Layout className="h-4 w-4" />
             </span>
             <span>
@@ -531,15 +531,15 @@ export default function AdminBerandaPage() {
 
       <form onSubmit={handleSaveConfig} className="space-y-8">
         {/* BAGIAN 1: HERO BANNER & FOTO UTAMA */}
-        <section className="space-y-4 rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-          <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2 border-b border-[#e3e0d8] pb-3">
-            <Layout className="h-5 w-5 text-[#a57c31]" />
+        <section className="space-y-4 rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+          <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2 border-b border-[#dce5f3] pb-3">
+            <Layout className="h-5 w-5 text-[#2149b5]" />
             1. Hero Banner &amp; Foto Utama Paling Atas
           </h2>
 
           <div className="space-y-4">
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+              <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                 Judul Utama Hero
               </label>
               <input
@@ -547,12 +547,12 @@ export default function AdminBerandaPage() {
                 required
                 value={heroTitle}
                 onChange={(e) => setHeroTitle(e.target.value)}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+              <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                 Subjudul / Narasi Hero
               </label>
               <textarea
@@ -560,18 +560,18 @@ export default function AdminBerandaPage() {
                 required
                 value={heroSubtitle}
                 onChange={(e) => setHeroSubtitle(e.target.value)}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-3.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] p-3.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+              <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                 Foto Utama Hero Banner
               </label>
               <div className="space-y-3">
-                <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dedbd2] bg-[#faf9f6] p-4 transition hover:border-[#bd9142]">
-                  <Upload className="h-6 w-6 text-[#a57c31] mb-1" />
-                  <span className="text-xs font-semibold text-[#34443b]">
+                <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dce5f3] bg-[#f8faff] p-4 transition hover:border-[#3157bd]">
+                  <Upload className="h-6 w-6 text-[#2149b5] mb-1" />
+                  <span className="text-xs font-semibold text-[#34435b]">
                     {uploadingHero ? 'Mengunggah foto hero...' : 'Pilih Foto Hero Baru'}
                   </span>
                   <input
@@ -584,7 +584,7 @@ export default function AdminBerandaPage() {
                 </label>
 
                 {heroImageUrl && (
-                  <div className="relative overflow-hidden rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-2 max-h-48 flex justify-center">
+                  <div className="relative overflow-hidden rounded-xl border border-[#dce5f3] bg-[#f8faff] p-2 max-h-48 flex justify-center">
                     <img src={heroImageUrl} alt="Preview Hero" className="h-full object-cover rounded-lg" />
                   </div>
                 )}
@@ -594,77 +594,77 @@ export default function AdminBerandaPage() {
         </section>
 
         {/* BAGIAN 2: STATISTIK ANGKA COUNTER */}
-        <section className="space-y-4 rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-          <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2 border-b border-[#e3e0d8] pb-3">
-            <Users className="h-5 w-5 text-[#a57c31]" />
+        <section className="space-y-4 rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+          <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2 border-b border-[#dce5f3] pb-3">
+            <Users className="h-5 w-5 text-[#2149b5]" />
             2. Statistik Sekolah (Animasi Counter Angka)
           </h2>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b] flex items-center gap-1.5">
-                <GraduationCap className="h-4 w-4 text-[#a57c31]" /> Total Siswa
+              <label className="mb-1 block text-xs font-semibold text-[#34435b] flex items-center gap-1.5">
+                <GraduationCap className="h-4 w-4 text-[#2149b5]" /> Total Siswa
               </label>
               <input
                 type="number"
                 required
                 value={statSiswa}
                 onChange={(e) => setStatSiswa(Number(e.target.value))}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b] flex items-center gap-1.5">
-                <Users className="h-4 w-4 text-[#a57c31]" /> Total Guru
+              <label className="mb-1 block text-xs font-semibold text-[#34435b] flex items-center gap-1.5">
+                <Users className="h-4 w-4 text-[#2149b5]" /> Total Guru
               </label>
               <input
                 type="number"
                 required
                 value={statGuru}
                 onChange={(e) => setStatGuru(Number(e.target.value))}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b] flex items-center gap-1.5">
-                <School className="h-4 w-4 text-[#a57c31]" /> Total Staf
+              <label className="mb-1 block text-xs font-semibold text-[#34435b] flex items-center gap-1.5">
+                <School className="h-4 w-4 text-[#2149b5]" /> Total Staf
               </label>
               <input
                 type="number"
                 required
                 value={statStaf}
                 onChange={(e) => setStatStaf(Number(e.target.value))}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b] flex items-center gap-1.5">
-                <Award className="h-4 w-4 text-[#a57c31]" /> Total Prestasi
+              <label className="mb-1 block text-xs font-semibold text-[#34435b] flex items-center gap-1.5">
+                <Award className="h-4 w-4 text-[#2149b5]" /> Total Prestasi
               </label>
               <input
                 type="number"
                 required
                 value={statPrestasi}
                 onChange={(e) => setStatPrestasi(Number(e.target.value))}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
           </div>
         </section>
 
         {/* BAGIAN 3: BANNER INFORMASI PPDB */}
-        <section className="space-y-4 rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-          <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2 border-b border-[#e3e0d8] pb-3">
-            <GraduationCap className="h-5 w-5 text-[#a57c31]" />
+        <section className="space-y-4 rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+          <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2 border-b border-[#dce5f3] pb-3">
+            <GraduationCap className="h-5 w-5 text-[#2149b5]" />
             3. Banner Informasi Pendaftaran PPDB
           </h2>
 
           <div className="space-y-4">
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+              <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                 Judul Banner PPDB
               </label>
               <input
@@ -672,12 +672,12 @@ export default function AdminBerandaPage() {
                 required
                 value={ppdbTitle}
                 onChange={(e) => setPpdbTitle(e.target.value)}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+              <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                 Deskripsi Singkat Banner PPDB
               </label>
               <textarea
@@ -685,7 +685,7 @@ export default function AdminBerandaPage() {
                 required
                 value={ppdbDesc}
                 onChange={(e) => setPpdbDesc(e.target.value)}
-                className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-3.5 text-sm text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] p-3.5 text-sm text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
               />
             </div>
           </div>
@@ -696,7 +696,7 @@ export default function AdminBerandaPage() {
           <button
             type="submit"
             disabled={savingConfig || uploadingHero}
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-6 py-3 text-xs font-semibold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.35)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] hover:shadow-[0_8px_20px_rgba(201,154,66,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#bd9142] disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-6 py-3 text-xs font-semibold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.35)] transition hover:from-[#6c88dc] hover:to-[#5577d5] hover:shadow-[0_8px_20px_rgba(49,87,189,0.45)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3157bd] disabled:opacity-50"
           >
             {savingConfig ? (
               <>
@@ -714,11 +714,11 @@ export default function AdminBerandaPage() {
       </form>
 
       {/* BAGIAN 4: KELOLA GALERI MOMEN KEGIATAN */}
-      <section className="space-y-4 rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-[#e3e0d8] pb-4">
+      <section className="space-y-4 rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-[#dce5f3] pb-4">
           <div>
-            <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2">
-              <ImageIcon className="h-5 w-5 text-[#a57c31]" />
+            <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2">
+              <ImageIcon className="h-5 w-5 text-[#2149b5]" />
               4. Kelola Galeri Momen Kegiatan (1 Video YouTube &amp; Maks. 6 Foto)
             </h2>
             <p className="mt-1 text-xs text-slate-400">
@@ -728,7 +728,7 @@ export default function AdminBerandaPage() {
           <button
             type="button"
             onClick={handleOpenAddGallery}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#dfcfaa] bg-[#fbf8f0] px-3.5 py-2 text-xs font-bold text-[#785e2d] hover:bg-[#f2efe7] transition shrink-0"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-[#dfcfaa] bg-[#f4f7ff] px-3.5 py-2 text-xs font-bold text-[#2149b5] hover:bg-[#edf2ff] transition shrink-0"
           >
             <Plus className="h-4 w-4" />
             <span>Tambah Item Galeri</span>
@@ -740,16 +740,16 @@ export default function AdminBerandaPage() {
             {galleryList.map((item) => (
               <div
                 key={item.id}
-                className="relative group overflow-hidden rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-2 shadow-md flex flex-col justify-between"
+                className="relative group overflow-hidden rounded-xl border border-[#dce5f3] bg-[#f8faff] p-2 shadow-md flex flex-col justify-between"
               >
                 {item.type === 'video' ? (
-                  <div className="relative h-32 w-full rounded-lg bg-[#f2efe7] flex flex-col items-center justify-center p-2 text-center border border-[#dfcfaa]">
-                    <Video className="h-8 w-8 text-[#a57c31] mb-1" />
-                    <span className="text-[10px] font-bold text-[#785e2d] uppercase">Video YouTube</span>
+                  <div className="relative h-32 w-full rounded-lg bg-[#edf2ff] flex flex-col items-center justify-center p-2 text-center border border-[#dfcfaa]">
+                    <Video className="h-8 w-8 text-[#2149b5] mb-1" />
+                    <span className="text-[10px] font-bold text-[#2149b5] uppercase">Video YouTube</span>
                     <span className="text-[10px] text-slate-400 truncate max-w-full">{item.title || item.url}</span>
                   </div>
                 ) : (
-                  <div className="relative h-32 w-full rounded-lg overflow-hidden bg-[#f2efe7]">
+                  <div className="relative h-32 w-full rounded-lg overflow-hidden bg-[#edf2ff]">
                     <img src={item.url} alt={item.title || 'Foto Galeri'} className="h-full w-full object-cover" />
                     {item.title && (
                       <span className="absolute bottom-1 left-1 right-1 rounded bg-slate-950/80 px-1.5 py-0.5 text-[10px] text-white truncate">
@@ -772,17 +772,17 @@ export default function AdminBerandaPage() {
             ))}
           </div>
         ) : (
-          <div className="text-center py-8 text-xs text-slate-500 italic border border-dashed border-[#e3e0d8] rounded-xl">
+          <div className="text-center py-8 text-xs text-slate-500 italic border border-dashed border-[#dce5f3] rounded-xl">
             Belum ada item galeri. Klik &quot;Tambah Item Galeri&quot; untuk menambahkan Video YouTube atau Foto.
           </div>
         )}
       </section>
 
       {/* BAGIAN 5: KELOLA KESAN & PESAN ALUMNI */}
-      <section className="space-y-4 rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-[#e3e0d8] pb-4">
-          <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2">
-            <Quote className="h-5 w-5 text-[#a57c31]" />
+      <section className="space-y-4 rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-[#dce5f3] pb-4">
+          <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2">
+            <Quote className="h-5 w-5 text-[#2149b5]" />
             5. Kelola Kesan &amp; Pesan Alumni
           </h2>
           <div className="flex flex-wrap items-center gap-3">
@@ -791,7 +791,7 @@ export default function AdminBerandaPage() {
               type="button"
               onClick={handleOpenAddAlumni}
               disabled={alumniList.length >= 3}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#dfcfaa] bg-[#fbf8f0] px-3.5 py-2 text-xs font-bold text-[#785e2d] transition hover:bg-[#f2efe7] disabled:cursor-not-allowed disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[#dfcfaa] bg-[#f4f7ff] px-3.5 py-2 text-xs font-bold text-[#2149b5] transition hover:bg-[#edf2ff] disabled:cursor-not-allowed disabled:opacity-50"
             >
               <Plus className="h-4 w-4" />
               <span>{alumniList.length >= 3 ? 'Batas 3 testimoni tercapai' : 'Tambah Testimoni Alumni'}</span>
@@ -804,24 +804,24 @@ export default function AdminBerandaPage() {
             {alumniList.map((item) => (
               <div
                 key={item.id}
-                className="flex w-full max-w-md flex-col justify-between rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-4 shadow-md xl:w-[calc(33.333%-1rem)]"
+                className="flex w-full max-w-md flex-col justify-between rounded-xl border border-[#dce5f3] bg-[#f8faff] p-4 shadow-md xl:w-[calc(33.333%-1rem)]"
               >
-                <p className="text-xs text-[#34443b] italic mb-4 line-clamp-4">
+                <p className="text-xs text-[#34435b] italic mb-4 line-clamp-4">
                   &quot;{item.quote}&quot;
                 </p>
 
-                <div className="space-y-2 border-t border-[#e3e0d8] pt-3">
+                <div className="space-y-2 border-t border-[#dce5f3] pt-3">
                   <div>
-                    <h4 className="text-xs font-bold text-[#17231f]">{item.name}</h4>
-                    <p className="text-[11px] text-[#a57c31]">{item.graduation_year}</p>
+                    <h4 className="text-xs font-bold text-[#1c2e70]">{item.name}</h4>
+                    <p className="text-[11px] text-[#2149b5]">{item.graduation_year}</p>
                     <p className="text-[10px] text-slate-500">{item.profession}</p>
                   </div>
 
-                  <div className="flex items-center justify-end gap-2 pt-2 border-t border-[#e3e0d8]">
+                  <div className="flex items-center justify-end gap-2 pt-2 border-t border-[#dce5f3]">
                     <button
                       type="button"
                       onClick={() => handleOpenEditAlumni(item)}
-                      className="rounded-lg border border-[#e3e0d8] bg-[#f2efe7] p-1.5 text-xs text-[#34443b] hover:text-[#17231f]"
+                      className="rounded-lg border border-[#dce5f3] bg-[#edf2ff] p-1.5 text-xs text-[#34435b] hover:text-[#1c2e70]"
                     >
                       <Edit3 className="h-3.5 w-3.5" />
                     </button>
@@ -838,7 +838,7 @@ export default function AdminBerandaPage() {
             ))}
           </div>
         ) : (
-          <div className="text-center py-8 text-xs text-slate-500 italic border border-dashed border-[#e3e0d8] rounded-xl">
+          <div className="text-center py-8 text-xs text-slate-500 italic border border-dashed border-[#dce5f3] rounded-xl">
             Belum ada testimoni alumni. Klik &quot;Tambah Testimoni Alumni&quot; di atas.
           </div>
         )}
@@ -847,16 +847,16 @@ export default function AdminBerandaPage() {
       {/* MODAL FORM GALERI */}
       {isGalleryModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm animate-fadeIn">
-          <div className="relative w-full max-w-lg rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-2xl">
-            <div className="flex items-center justify-between border-b border-[#e3e0d8] pb-4">
-              <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2">
-                <ImageIcon className="h-5 w-5 text-[#a57c31]" />
+          <div className="relative w-full max-w-lg rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[#dce5f3] pb-4">
+              <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2">
+                <ImageIcon className="h-5 w-5 text-[#2149b5]" />
                 Tambah Item Galeri Momen
               </h2>
               <button
                 type="button"
                 onClick={() => setIsGalleryModalOpen(false)}
-                className="rounded-lg bg-[#f2efe7] p-1.5 text-slate-400 hover:text-[#17231f]"
+                className="rounded-lg bg-[#edf2ff] p-1.5 text-slate-400 hover:text-[#1c2e70]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -864,7 +864,7 @@ export default function AdminBerandaPage() {
 
             <form onSubmit={handleSaveGallery} className="mt-4 space-y-4">
               <div>
-                <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                   Jenis Item Galeri
                 </label>
                 <div className="flex gap-2">
@@ -873,8 +873,8 @@ export default function AdminBerandaPage() {
                     onClick={() => { setGalleryType('image'); setGalleryUrl('') }}
                     className={`flex-1 rounded-xl border py-2 text-xs font-bold transition ${
                       galleryType === 'image'
-                        ? 'border-[#bd9142] bg-[#fbf8f0] text-[#785e2d]'
-                        : 'border-[#e3e0d8] bg-[#faf9f6] text-slate-400'
+                        ? 'border-[#3157bd] bg-[#f4f7ff] text-[#2149b5]'
+                        : 'border-[#dce5f3] bg-[#f8faff] text-slate-400'
                     }`}
                   >
                     Foto Kegiatan (Maks 6)
@@ -884,8 +884,8 @@ export default function AdminBerandaPage() {
                     onClick={() => { setGalleryType('video'); setGalleryUrl('') }}
                     className={`flex-1 rounded-xl border py-2 text-xs font-bold transition ${
                       galleryType === 'video'
-                        ? 'border-[#bd9142] bg-[#fbf8f0] text-[#785e2d]'
-                        : 'border-[#e3e0d8] bg-[#faf9f6] text-slate-400'
+                        ? 'border-[#3157bd] bg-[#f4f7ff] text-[#2149b5]'
+                        : 'border-[#dce5f3] bg-[#f8faff] text-slate-400'
                     }`}
                   >
                     Video YouTube
@@ -895,7 +895,7 @@ export default function AdminBerandaPage() {
 
               {galleryType === 'video' ? (
                 <div>
-                  <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                  <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                     URL Video YouTube
                   </label>
                   <input
@@ -904,7 +904,7 @@ export default function AdminBerandaPage() {
                     value={galleryUrl}
                     onChange={(e) => setGalleryUrl(e.target.value)}
                     placeholder="https://www.youtube.com/watch?v=XXXXX atau https://youtu.be/XXXXX"
-                    className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-xs text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                    className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-xs text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
                   />
                   <p className="mt-2 text-[10px] leading-relaxed text-slate-500">
                     Pastikan video dapat ditonton publik atau tidak publik, dan izin penyematan video di YouTube aktif.
@@ -913,18 +913,18 @@ export default function AdminBerandaPage() {
               ) : (
                 <div>
                   <div className="flex items-center justify-between mb-1">
-                    <label className="block text-xs font-semibold text-[#34443b]">
+                    <label className="block text-xs font-semibold text-[#34435b]">
                       Upload Foto Kegiatan (Bisa Lebih dari 1 / Multiple)
                     </label>
-                    <span className="text-[10px] text-[#a57c31] font-bold">
+                    <span className="text-[10px] text-[#2149b5] font-bold">
                       Sisa Slot: {6 - currentImageCount - galleryImages.length} Foto
                     </span>
                   </div>
 
                   <div className="space-y-3">
-                    <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dedbd2] bg-[#faf9f6] p-4 transition hover:border-[#bd9142]">
-                      <Upload className="h-6 w-6 text-[#a57c31] mb-1" />
-                      <span className="text-xs font-semibold text-[#34443b]">
+                    <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dce5f3] bg-[#f8faff] p-4 transition hover:border-[#3157bd]">
+                      <Upload className="h-6 w-6 text-[#2149b5] mb-1" />
+                      <span className="text-xs font-semibold text-[#34435b]">
                         {uploadingGalleryImg ? 'Mengunggah foto...' : '+ Pilih Foto (Bisa Multiple maks 6)'}
                       </span>
                       <input
@@ -939,9 +939,9 @@ export default function AdminBerandaPage() {
 
                     {/* Preview List Foto yang akan Diunggah */}
                     {galleryImages.length > 0 && (
-                      <div className="grid grid-cols-3 gap-2 max-h-40 overflow-y-auto p-2 border border-[#e3e0d8] rounded-xl bg-[#faf9f6]">
+                      <div className="grid grid-cols-3 gap-2 max-h-40 overflow-y-auto p-2 border border-[#dce5f3] rounded-xl bg-[#f8faff]">
                         {galleryImages.map((img, idx) => (
-                          <div key={idx} className="relative group h-20 rounded-lg overflow-hidden border border-[#e3e0d8] bg-[#f2efe7]">
+                          <div key={idx} className="relative group h-20 rounded-lg overflow-hidden border border-[#dce5f3] bg-[#edf2ff]">
                             <img src={img.url} alt={`Preview ${idx}`} className="h-full w-full object-cover" />
                             <button
                               type="button"
@@ -958,18 +958,18 @@ export default function AdminBerandaPage() {
                 </div>
               )}
 
-              <div className="flex justify-end gap-2 border-t border-[#e3e0d8] pt-4">
+              <div className="flex justify-end gap-2 border-t border-[#dce5f3] pt-4">
                 <button
                   type="button"
                   onClick={() => setIsGalleryModalOpen(false)}
-                  className="rounded-xl border border-[#e3e0d8] px-4 py-2 text-xs font-semibold text-slate-500 transition hover:bg-[#faf9f6] hover:text-[#17231f]"
+                  className="rounded-xl border border-[#dce5f3] px-4 py-2 text-xs font-semibold text-slate-500 transition hover:bg-[#f8faff] hover:text-[#1c2e70]"
                 >
                   Batal
                 </button>
                 <button
                   type="submit"
                   disabled={savingGallery || uploadingGalleryImg}
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-5 py-2 text-xs font-bold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.25)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] disabled:opacity-50"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-5 py-2 text-xs font-bold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.25)] transition hover:from-[#6c88dc] hover:to-[#5577d5] disabled:opacity-50"
                 >
                   {savingGallery ? (
                     <>
@@ -992,16 +992,16 @@ export default function AdminBerandaPage() {
       {/* MODAL FORM ALUMNI */}
       {isAlumniModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm animate-fadeIn">
-          <div className="relative w-full max-w-lg rounded-2xl border border-[#e3e0d8] bg-white p-6 shadow-2xl">
-            <div className="flex items-center justify-between border-b border-[#e3e0d8] pb-4">
-              <h2 className="text-base font-bold text-[#17231f] flex items-center gap-2">
-                <Quote className="h-5 w-5 text-[#a57c31]" />
+          <div className="relative w-full max-w-lg rounded-2xl border border-[#dce5f3] bg-white p-6 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[#dce5f3] pb-4">
+              <h2 className="text-base font-bold text-[#1c2e70] flex items-center gap-2">
+                <Quote className="h-5 w-5 text-[#2149b5]" />
                 {editingAlumniId ? 'Edit Testimoni Alumni' : 'Tambah Testimoni Alumni'}
               </h2>
               <button
                 type="button"
                 onClick={() => setIsAlumniModalOpen(false)}
-                className="rounded-lg bg-[#f2efe7] p-1.5 text-slate-400 hover:text-[#17231f]"
+                className="rounded-lg bg-[#edf2ff] p-1.5 text-slate-400 hover:text-[#1c2e70]"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -1009,7 +1009,7 @@ export default function AdminBerandaPage() {
 
             <form onSubmit={handleSaveAlumni} className="mt-4 space-y-4">
               <div>
-                <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                   Nama Lengkap Alumni
                 </label>
                 <input
@@ -1018,13 +1018,13 @@ export default function AdminBerandaPage() {
                   value={alumniName}
                   onChange={(e) => setAlumniName(e.target.value)}
                   placeholder="Contoh: Ahmad Fauzi, S.Kom."
-                  className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-xs text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-xs text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div>
-                  <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                  <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                     Angkatan Lulusan
                   </label>
                   <input
@@ -1033,12 +1033,12 @@ export default function AdminBerandaPage() {
                     value={alumniYear}
                     onChange={(e) => setAlumniYear(e.target.value)}
                     placeholder="Contoh: Alumni Angkatan 2021"
-                    className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-xs text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                    className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-xs text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
                   />
                 </div>
 
                 <div>
-                  <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                  <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                     Pekerjaan / Status Saat Ini
                   </label>
                   <input
@@ -1047,13 +1047,13 @@ export default function AdminBerandaPage() {
                     value={alumniProfession}
                     onChange={(e) => setAlumniProfession(e.target.value)}
                     placeholder="Contoh: Software Engineer"
-                    className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] px-3.5 py-2.5 text-xs text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                    className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-xs text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="mb-1 block text-xs font-semibold text-[#34443b]">
+                <label className="mb-1 block text-xs font-semibold text-[#34435b]">
                   Kesan, Pesan / Testimoni
                 </label>
                 <textarea
@@ -1062,32 +1062,32 @@ export default function AdminBerandaPage() {
                   value={alumniQuote}
                   onChange={(e) => setAlumniQuote(e.target.value)}
                   placeholder="Tuliskan testimoni atau kesan pesan selama sekolah..."
-                  className="w-full rounded-xl border border-[#e3e0d8] bg-[#faf9f6] p-3.5 text-xs text-[#17231f] focus:border-[#bd9142] focus:bg-white focus:ring-4 focus:ring-[#bd9142]/10 focus:outline-none"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] p-3.5 text-xs text-[#1c2e70] focus:border-[#3157bd] focus:bg-white focus:ring-4 focus:ring-[#3157bd]/10 focus:outline-none"
                 />
               </div>
 
-              <label className="flex items-center gap-2 text-xs font-semibold text-[#34443b]">
+              <label className="flex items-center gap-2 text-xs font-semibold text-[#34435b]">
                 <input
                   type="checkbox"
                   checked={alumniIsActive}
                   onChange={(e) => setAlumniIsActive(e.target.checked)}
-                  className="h-4 w-4 accent-[#c99a42]"
+                  className="h-4 w-4 accent-[#3157bd]"
                 />
                 Tampilkan testimoni ini di halaman beranda
               </label>
 
-              <div className="flex justify-end gap-2 border-t border-[#e3e0d8] pt-4">
+              <div className="flex justify-end gap-2 border-t border-[#dce5f3] pt-4">
                 <button
                   type="button"
                   onClick={() => setIsAlumniModalOpen(false)}
-                  className="rounded-xl border border-[#e3e0d8] px-4 py-2 text-xs font-semibold text-slate-500 transition hover:bg-[#faf9f6] hover:text-[#17231f]"
+                  className="rounded-xl border border-[#dce5f3] px-4 py-2 text-xs font-semibold text-slate-500 transition hover:bg-[#f8faff] hover:text-[#1c2e70]"
                 >
                   Batal
                 </button>
                 <button
                   type="submit"
                   disabled={savingAlumni}
-                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-5 py-2 text-xs font-bold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.25)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] disabled:opacity-50"
+                  className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-5 py-2 text-xs font-bold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.25)] transition hover:from-[#6c88dc] hover:to-[#5577d5] disabled:opacity-50"
                 >
                   {savingAlumni ? (
                     <>

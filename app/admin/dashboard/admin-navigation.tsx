@@ -52,6 +52,8 @@ const aboutGroups: MenuGroup[] = [
       ["TKJ", "/admin/dashboard/konsentrasi-keahlian/tkj"],
       ["TKR", "/admin/dashboard/konsentrasi-keahlian/tkr"],
       ["DKV", "/admin/dashboard/konsentrasi-keahlian/dkv"],
+      ["TBSM", "/admin/dashboard/konsentrasi-keahlian/tbsm"],
+      ["DPB", "/admin/dashboard/konsentrasi-keahlian/dpb"],
     ],
   },
   {
@@ -95,8 +97,8 @@ export default function AdminNavigation() {
     <>
       <Link href="/admin/dashboard" aria-current={pathname === "/admin/dashboard" ? "page" : undefined}
         onClick={() => setMobileOpen(false)}
-        className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-[13px] font-medium transition ${pathname === "/admin/dashboard" ? "bg-[#c99a42] text-[#17231f]" : "text-white/65 hover:bg-white/[0.07] hover:text-white"}`}>
-        <LayoutDashboard className={`h-4 w-4 ${pathname === "/admin/dashboard" ? "text-[#17231f]" : "text-white/40"}`} /> Dashboard
+        className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-[13px] font-medium transition ${pathname === "/admin/dashboard" ? "bg-[#3157bd] text-white" : "text-white/65 hover:bg-white/[0.07] hover:text-white"}`}>
+        <LayoutDashboard className={`h-4 w-4 ${pathname === "/admin/dashboard" ? "text-white" : "text-white/40"}`} /> Dashboard
       </Link>
       <p className="mb-2 mt-7 px-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/35">Navigasi website</p>
       {aboutGroups.map((group) => {
@@ -110,7 +112,7 @@ export default function AdminNavigation() {
               href={group.href}
               aria-current={groupActive ? "page" : undefined}
               onClick={() => setMobileOpen(false)}
-              className={`flex items-center rounded-lg px-3 py-2.5 text-[13px] font-medium transition ${groupActive ? "text-amber-200" : "text-white/65 hover:bg-white/[0.07] hover:text-white"}`}
+              className={`flex items-center rounded-lg px-3 py-2.5 text-[13px] font-medium transition ${groupActive ? "text-blue-200" : "text-white/65 hover:bg-white/[0.07] hover:text-white"}`}
             >
               {group.title}
             </Link>
@@ -119,7 +121,7 @@ export default function AdminNavigation() {
         return (
           <section key={group.title} className="mb-1">
             <button type="button" aria-expanded={expanded} onClick={() => setOpenGroup(expanded ? null : group.title)}
-              className={`flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-[13px] font-medium transition active:scale-[0.99] ${groupActive ? "text-amber-200" : "text-white/65 hover:bg-white/[0.07] hover:text-white"}`}>
+              className={`flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-[13px] font-medium transition active:scale-[0.99] ${groupActive ? "text-blue-200" : "text-white/65 hover:bg-white/[0.07] hover:text-white"}`}>
               <span>{group.title}</span>
               <ChevronDown className={`h-4 w-4 text-white/35 transition-transform duration-200 ${expanded ? "rotate-180" : ""}`} />
             </button>
@@ -130,12 +132,12 @@ export default function AdminNavigation() {
             >
               {groupItems?.map((section) => (
                 <div key={section.title} className="pb-2 pl-3">
-                  {group.title === "Tentang Kami" && <p className="mb-1 mt-2 border-l border-amber-400/50 pl-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-amber-200/65">{section.title}</p>}
+                  {group.title === "Tentang Kami" && <p className="mb-1 mt-2 border-l border-blue-400/50 pl-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-blue-200/65">{section.title}</p>}
                   <ul className="ml-1.5 space-y-0.5 border-l border-white/10">
                     {section.items?.map(([label, href]) => {
                       const active = pathname === href;
                       return <li key={href}><Link href={href} aria-current={active ? "page" : undefined} onClick={() => setMobileOpen(false)}
-                        className={`block rounded-r-md py-2 pl-4 pr-2 text-xs leading-snug transition ${active ? "bg-white/[0.09] font-semibold text-amber-200" : "text-white/55 hover:bg-white/[0.05] hover:text-white"}`}>{label}</Link></li>;
+                        className={`block rounded-r-md py-2 pl-4 pr-2 text-xs leading-snug transition ${active ? "bg-white/[0.09] font-semibold text-blue-200" : "text-white/55 hover:bg-white/[0.05] hover:text-white"}`}>{label}</Link></li>;
                     })}
                   </ul>
                 </div>
@@ -149,10 +151,10 @@ export default function AdminNavigation() {
 
   return <>
     <nav aria-label="Navigasi admin dan website" className="hidden flex-1 space-y-1 overflow-y-auto px-3 py-6 md:block">{links}</nav>
-    <div className="sticky top-[65px] z-20 border-b border-[#dedbd2] bg-[#f8f7f3]/95 px-4 py-2 backdrop-blur sm:px-8 md:hidden">
-      <button type="button" onClick={() => setMobileOpen(!mobileOpen)} aria-expanded={mobileOpen} aria-controls="admin-mobile-navigation" className="flex min-h-11 w-full items-center justify-between rounded-xl border border-[#e5e1d7] bg-white px-3.5 py-2 text-left text-[#26352e] shadow-sm transition active:scale-[0.99]">
+    <div className="sticky top-[65px] z-20 border-b border-[#dce5f3] bg-[#f8faff]/95 px-4 py-2 backdrop-blur sm:px-8 md:hidden">
+      <button type="button" onClick={() => setMobileOpen(!mobileOpen)} aria-expanded={mobileOpen} aria-controls="admin-mobile-navigation" className="flex min-h-11 w-full items-center justify-between rounded-xl border border-[#dce5f3] bg-white px-3.5 py-2 text-left text-[#26352e] shadow-sm transition active:scale-[0.99]">
         <span className="flex min-w-0 items-center gap-3">
-          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#17231f] text-amber-300">{mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}</span>
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#1c2e70] text-blue-300">{mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}</span>
           <span className="min-w-0">
             <span className="block text-xs font-semibold">Menu admin</span>
             <span className="block truncate text-[10px] text-slate-500">{activeGroup ?? (pathname === "/admin/dashboard" ? "Dashboard" : "Navigasi website")}</span>
@@ -165,7 +167,7 @@ export default function AdminNavigation() {
         aria-label="Navigasi admin dan website"
         aria-hidden={!mobileOpen}
         inert={!mobileOpen}
-        className={`space-y-1 overflow-x-hidden rounded-xl bg-[#17231f] px-3 transition-[max-height,opacity,padding] duration-300 ease-in-out ${mobileOpen ? "max-h-[65vh] overflow-y-auto py-3 pb-4 opacity-100" : "pointer-events-none max-h-0 overflow-hidden py-0 opacity-0"}`}
+        className={`space-y-1 overflow-x-hidden rounded-xl bg-[#1c2e70] px-3 transition-[max-height,opacity,padding] duration-300 ease-in-out ${mobileOpen ? "max-h-[65vh] overflow-y-auto py-3 pb-4 opacity-100" : "pointer-events-none max-h-0 overflow-hidden py-0 opacity-0"}`}
       >
         {links}
       </nav>

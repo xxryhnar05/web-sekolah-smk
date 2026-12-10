@@ -169,26 +169,26 @@ export default function AdminDataSekolahPage() {
   if (loadingData) {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-slate-500">
-        <Loader2 className="h-6 w-6 animate-spin text-[#bd9142]" />
+        <Loader2 className="h-6 w-6 animate-spin text-[#3157bd]" />
         <span className="ml-3 text-sm">Memuat data identitas sekolah...</span>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#17231f] px-6 py-8 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-8 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="max-w-xl">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300"><span className="h-px w-6 bg-amber-300" /> Tentang Kami</p>
+          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300"><span className="h-px w-6 bg-blue-300" /> Tentang Kami</p>
           <h1 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Data Identitas Sekolah</h1>
           <p className="mt-3 max-w-md text-sm leading-6 text-white/65">Perbarui informasi legalitas, alamat, dokumen, dan fasilitas sekolah.</p>
         </div>
         <div className="mt-7 border-t border-white/10 pt-5 lg:mt-0 lg:border-l lg:border-t-0 lg:pl-7 lg:pt-0">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/45">Area pengelolaan</p>
           <div className="flex min-h-14 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.05] px-4 py-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#c99a42]/15 text-amber-300"><Building2 className="h-4 w-4" /></span>
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3157bd]/15 text-blue-300"><Building2 className="h-4 w-4" /></span>
             <span><span className="block text-xs font-medium text-white/85">Profil sekolah</span><span className="mt-1 block text-[11px] text-white/45">Identitas dan legalitas</span></span>
           </div>
         </div>
@@ -215,10 +215,10 @@ export default function AdminDataSekolahPage() {
         )}
 
         {/* KELOMPOK 1: IDENTITAS UMUM & INSTITUSI */}
-        <section className="space-y-5 rounded-2xl border border-[#e3e0d8] bg-white p-5 shadow-[0_8px_24px_rgba(40,51,46,0.045)] sm:p-7">
-          <div className="flex items-center gap-3 border-b border-[#e3e0d8] pb-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]"><Building2 className="h-4 w-4" /></span>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-[#17231f]">
+        <section className="space-y-5 rounded-2xl border border-[#dce5f3] bg-white p-5 shadow-[0_8px_24px_rgba(31,55,120,0.045)] sm:p-7">
+          <div className="flex items-center gap-3 border-b border-[#dce5f3] pb-3">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]"><Building2 className="h-4 w-4" /></span>
+            <h2 className="text-sm font-bold uppercase tracking-wider text-[#1c2e70]">
               Identitas Umum &amp; Kelembagaan
             </h2>
           </div>
@@ -232,7 +232,7 @@ export default function AdminDataSekolahPage() {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Contoh: SMA MUTIARA NGORO"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -244,7 +244,7 @@ export default function AdminDataSekolahPage() {
                 value={npsn}
                 onChange={(e) => setNpsn(e.target.value)}
                 placeholder="Contoh: 20554123"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -253,7 +253,7 @@ export default function AdminDataSekolahPage() {
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value)}
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               >
                 <option value="Swasta">Swasta</option>
                 <option value="Negeri">Negeri</option>
@@ -267,7 +267,7 @@ export default function AdminDataSekolahPage() {
                 value={educationForm}
                 onChange={(e) => setEducationForm(e.target.value)}
                 placeholder="SMK / SMA"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -278,7 +278,7 @@ export default function AdminDataSekolahPage() {
                 value={fosteringMinistry}
                 onChange={(e) => setFosteringMinistry(e.target.value)}
                 placeholder="Kemendikbudristek"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -289,7 +289,7 @@ export default function AdminDataSekolahPage() {
                 value={umbrellaOrganization}
                 onChange={(e) => setUmbrellaOrganization(e.target.value)}
                 placeholder="Majelis Dikdasmen Muhammadiyah"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -300,7 +300,7 @@ export default function AdminDataSekolahPage() {
                 value={npyp}
                 onChange={(e) => setNpyp(e.target.value)}
                 placeholder="Contoh: YP0123456"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -311,17 +311,17 @@ export default function AdminDataSekolahPage() {
                 value={accreditation}
                 onChange={(e) => setAccreditation(e.target.value)}
                 placeholder="A / Unggul"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
           </div>
         </section>
 
         {/* KELOMPOK 2: ALAMAT & WILAYAH */}
-        <section className="space-y-5 rounded-2xl border border-[#e3e0d8] bg-white p-5 shadow-[0_8px_24px_rgba(40,51,46,0.045)] sm:p-7">
-          <div className="flex items-center gap-3 border-b border-[#e3e0d8] pb-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]"><MapPin className="h-4 w-4" /></span>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-[#17231f]">
+        <section className="space-y-5 rounded-2xl border border-[#dce5f3] bg-white p-5 shadow-[0_8px_24px_rgba(31,55,120,0.045)] sm:p-7">
+          <div className="flex items-center gap-3 border-b border-[#dce5f3] pb-3">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]"><MapPin className="h-4 w-4" /></span>
+            <h2 className="text-sm font-bold uppercase tracking-wider text-[#1c2e70]">
               Alamat &amp; Lokasi Wilayah
             </h2>
           </div>
@@ -335,7 +335,7 @@ export default function AdminDataSekolahPage() {
                 value={address}
                 onChange={(e) => setAddress(e.target.value)}
                 placeholder="Jl. Raya Ngoro No. 123..."
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] p-3 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] p-3 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -347,7 +347,7 @@ export default function AdminDataSekolahPage() {
                   value={village}
                   onChange={(e) => setVillage(e.target.value)}
                   placeholder="Sedati"
-                  className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
@@ -358,7 +358,7 @@ export default function AdminDataSekolahPage() {
                   value={district}
                   onChange={(e) => setDistrict(e.target.value)}
                   placeholder="Ngoro"
-                  className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
@@ -369,7 +369,7 @@ export default function AdminDataSekolahPage() {
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                   placeholder="Kab. Mojokerto"
-                  className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
 
@@ -380,7 +380,7 @@ export default function AdminDataSekolahPage() {
                   value={province}
                   onChange={(e) => setProvince(e.target.value)}
                   placeholder="Jawa Timur"
-                  className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                  className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
                 />
               </div>
             </div>
@@ -388,10 +388,10 @@ export default function AdminDataSekolahPage() {
         </section>
 
         {/* KELOMPOK 3: SK PENDIRIAN & SK OPERASIONAL */}
-        <section className="space-y-5 rounded-2xl border border-[#e3e0d8] bg-white p-5 shadow-[0_8px_24px_rgba(40,51,46,0.045)] sm:p-7">
-          <div className="flex items-center gap-3 border-b border-[#e3e0d8] pb-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]"><FileText className="h-4 w-4" /></span>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-[#17231f]">
+        <section className="space-y-5 rounded-2xl border border-[#dce5f3] bg-white p-5 shadow-[0_8px_24px_rgba(31,55,120,0.045)] sm:p-7">
+          <div className="flex items-center gap-3 border-b border-[#dce5f3] pb-3">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]"><FileText className="h-4 w-4" /></span>
+            <h2 className="text-sm font-bold uppercase tracking-wider text-[#1c2e70]">
               SK Pendirian &amp; SK Operasional
             </h2>
           </div>
@@ -404,7 +404,7 @@ export default function AdminDataSekolahPage() {
                 value={establishmentSkNumber}
                 onChange={(e) => setEstablishmentSkNumber(e.target.value)}
                 placeholder="421.3/123/SK/2005"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -414,7 +414,7 @@ export default function AdminDataSekolahPage() {
                 type="date"
                 value={establishmentSkDate}
                 onChange={(e) => setEstablishmentSkDate(e.target.value)}
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -425,7 +425,7 @@ export default function AdminDataSekolahPage() {
                 value={operationalSkNumber}
                 onChange={(e) => setOperationalSkNumber(e.target.value)}
                 placeholder="19.03/456/2018"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -435,7 +435,7 @@ export default function AdminDataSekolahPage() {
                 type="date"
                 value={operationalSkDate}
                 onChange={(e) => setOperationalSkDate(e.target.value)}
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
           </div>
@@ -443,10 +443,10 @@ export default function AdminDataSekolahPage() {
         </section>
 
         {/* KELOMPOK 4: SARANA & PRASARANA RINGKAS */}
-        <section className="space-y-5 rounded-2xl border border-[#e3e0d8] bg-white p-5 shadow-[0_8px_24px_rgba(40,51,46,0.045)] sm:p-7">
-          <div className="flex items-center gap-3 border-b border-[#e3e0d8] pb-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]"><Zap className="h-4 w-4" /></span>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-[#17231f]">
+        <section className="space-y-5 rounded-2xl border border-[#dce5f3] bg-white p-5 shadow-[0_8px_24px_rgba(31,55,120,0.045)] sm:p-7">
+          <div className="flex items-center gap-3 border-b border-[#dce5f3] pb-3">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]"><Zap className="h-4 w-4" /></span>
+            <h2 className="text-sm font-bold uppercase tracking-wider text-[#1c2e70]">
               Sarana &amp; Fasilitas Pendukung
             </h2>
           </div>
@@ -459,7 +459,7 @@ export default function AdminDataSekolahPage() {
                 value={landArea}
                 onChange={(e) => setLandArea(e.target.value)}
                 placeholder="Contoh: 4.500 m²"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -470,7 +470,7 @@ export default function AdminDataSekolahPage() {
                 value={internetAccess}
                 onChange={(e) => setInternetAccess(e.target.value)}
                 placeholder="Contoh: Dedicated Fiber 100 Mbps"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
 
@@ -481,7 +481,7 @@ export default function AdminDataSekolahPage() {
                 value={electricitySource}
                 onChange={(e) => setElectricitySource(e.target.value)}
                 placeholder="Contoh: PLN 13.000 VA + Genset"
-                className="w-full rounded-xl border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10"
+                className="w-full rounded-xl border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10"
               />
             </div>
           </div>
@@ -492,7 +492,7 @@ export default function AdminDataSekolahPage() {
           <button
             type="submit"
             disabled={saving}
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-8 py-3 text-sm font-semibold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.35)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] disabled:cursor-wait disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-8 py-3 text-sm font-semibold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.35)] transition hover:from-[#6c88dc] hover:to-[#5577d5] disabled:cursor-wait disabled:opacity-50"
           >
             {saving ? (
               <>

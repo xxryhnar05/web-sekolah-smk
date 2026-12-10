@@ -376,7 +376,7 @@ export default function HomePage() {
               </Link>
 
               <Link
-                href="/prestasi-mulia/berita"
+                href="/info-mutu/berita"
                 className="hero-cta hero-cta-secondary inline-flex items-center gap-2 rounded-xl border border-[#13266c]/20 bg-white/70 px-4 py-2.5 text-[11px] font-bold uppercase tracking-wide text-[#13266c] sm:px-5 sm:text-xs"
               >
                 <span>Jelajahi Berita</span>
@@ -535,7 +535,7 @@ export default function HomePage() {
             </h2>
           </div>
           <Link
-            href="/prestasi-mulia/berita"
+            href="/info-mutu/berita"
             className="inline-flex w-fit items-center gap-2 rounded-full border border-[#dce5fa] bg-white/90 px-4 py-2.5 text-xs font-semibold text-[#173a9b] shadow-sm transition hover:border-[#173a9b]/40 hover:bg-[#f5f7ff] sm:px-5 sm:text-sm"
           >
             <span>Lihat Semua Berita</span>
@@ -582,7 +582,7 @@ export default function HomePage() {
                   </div>
 
                   <Link
-                    href={`/prestasi-mulia/berita/${item.id}`}
+                    href={`/info-mutu/berita/${item.id}`}
                     className="mt-auto flex items-center gap-2 pt-1 text-xs font-semibold text-[#173a9b] transition hover:gap-3 hover:text-[#3157b3] sm:text-sm"
                   >
                     <span>Baca Selengkapnya</span>

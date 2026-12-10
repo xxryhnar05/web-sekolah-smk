@@ -42,9 +42,9 @@ interface MajorDKV {
 }
 
 const inputClass =
-  'w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] px-3.5 py-2.5 text-sm text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10'
+  'w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] px-3.5 py-2.5 text-sm text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10'
 const textareaClass =
-  'w-full rounded-lg border border-[#dedbd2] bg-[#faf9f6] p-3.5 text-sm leading-7 text-[#17231f] placeholder:text-slate-400 transition focus:border-[#bd9142] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#bd9142]/10'
+  'w-full rounded-lg border border-[#dce5f3] bg-[#f8faff] p-3.5 text-sm leading-7 text-[#1c2e70] placeholder:text-slate-400 transition focus:border-[#3157bd] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#3157bd]/10'
 const listTextareaClass = `${textareaClass} font-mono text-xs`
 
 export default function AdminDkvPage() {
@@ -231,23 +231,23 @@ export default function AdminDkvPage() {
   if (loading) {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-slate-500">
-        <Loader2 className="h-6 w-6 animate-spin text-[#bd9142]" />
+        <Loader2 className="h-6 w-6 animate-spin text-[#3157bd]" />
         <span className="ml-3 text-sm">Memuat data Admin DKV...</span>
       </div>
     )
   }
 
   return (
-    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34443b] antialiased">
-      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#17231f] px-6 py-8 text-white shadow-[0_16px_36px_rgba(23,35,31,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
+    <div className="mx-auto w-full max-w-[1440px] space-y-7 font-sans text-[#34435b] antialiased">
+      <section className="relative isolate grid overflow-hidden rounded-2xl bg-[#1c2e70] px-6 py-8 text-white shadow-[0_16px_36px_rgba(28,46,112,0.16)] sm:px-9 sm:py-9 lg:grid-cols-[1fr_300px] lg:items-center lg:gap-8">
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[url('/batik2.png')] bg-[length:420px_auto] bg-right-top bg-no-repeat opacity-35 mix-blend-screen" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#17231f] via-[#17231f]/95 to-[#17231f]/35" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-[#1c2e70] via-[#1c2e70]/95 to-[#1c2e70]/35" />
         <div className="max-w-xl">
-          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-amber-300">
-            <span className="h-px w-6 bg-amber-300" /> Konsentrasi Keahlian
+          <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-300">
+            <span className="h-px w-6 bg-blue-300" /> Konsentrasi Keahlian
           </p>
           <h1 className="mt-4 flex items-center gap-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-            <Palette className="h-7 w-7 shrink-0 text-amber-300" />
+            <Palette className="h-7 w-7 shrink-0 text-blue-300" />
             Kelola DKV
           </h1>
           <p className="mt-3 max-w-md text-sm leading-6 text-white/65">
@@ -259,7 +259,7 @@ export default function AdminDkvPage() {
             Area pengelolaan
           </p>
           <div className="flex min-h-14 items-center gap-3 rounded-lg border border-white/10 bg-white/[0.05] px-4 py-3">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#c99a42]/15 text-amber-300">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#3157bd]/15 text-blue-300">
               <Palette className="h-4 w-4" />
             </span>
             <span>
@@ -287,20 +287,20 @@ export default function AdminDkvPage() {
         </div>
       )}
 
-      <form onSubmit={handleSubmit} className="overflow-hidden rounded-2xl border border-[#e3e0d8] bg-white shadow-[0_8px_24px_rgba(40,51,46,0.045)]">
-        <div className="relative flex flex-wrap items-center justify-between gap-3 overflow-hidden border-b border-[#e3e0d8] bg-gradient-to-r from-[#faf9f6] via-white to-[#faf9f6] px-5 py-5 sm:px-7 lg:px-8">
+      <form onSubmit={handleSubmit} className="overflow-hidden rounded-2xl border border-[#dce5f3] bg-white shadow-[0_8px_24px_rgba(31,55,120,0.045)]">
+        <div className="relative flex flex-wrap items-center justify-between gap-3 overflow-hidden border-b border-[#dce5f3] bg-gradient-to-r from-[#f8faff] via-white to-[#f8faff] px-5 py-5 sm:px-7 lg:px-8">
           <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 w-64 bg-[url('/batik2.png')] bg-[length:240px_auto] bg-right bg-no-repeat opacity-[0.07]" />
           <div className="relative flex items-center gap-3.5">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#17231f] text-amber-300 shadow-[0_4px_12px_rgba(23,35,31,0.2)]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#1c2e70] text-blue-300 shadow-[0_4px_12px_rgba(28,46,112,0.2)]">
               <Palette className="h-4 w-4" />
             </span>
             <div>
-              <h2 className="text-sm font-semibold tracking-tight text-[#17231f]">Formulir Konsentrasi Keahlian DKV</h2>
+              <h2 className="text-sm font-semibold tracking-tight text-[#1c2e70]">Formulir Konsentrasi Keahlian DKV</h2>
               <p className="mt-0.5 text-xs text-slate-500">Perubahan akan tampil di halaman publik setelah disimpan.</p>
             </div>
           </div>
-          <span className="relative inline-flex items-center gap-2 rounded-full border border-[#dfcfaa] bg-[#fbf8f0] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#785e2d]">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#c99a42]" /> Konsentrasi Keahlian
+          <span className="relative inline-flex items-center gap-2 rounded-full border border-[#dfcfaa] bg-[#f4f7ff] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#2149b5]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#3157bd]" /> Konsentrasi Keahlian
           </span>
         </div>
 
@@ -335,9 +335,9 @@ export default function AdminDkvPage() {
         </div>
 
         {/* SECTION MULTIPLE UPLOAD BANNER UTAMA SLIDER */}
-        <section className="space-y-5 rounded-xl border border-[#e3e0d8] bg-[#faf9f6]/70 p-4 sm:p-6">
-          <label className="flex items-center gap-2 text-sm font-semibold text-[#17231f]">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+        <section className="space-y-5 rounded-xl border border-[#dce5f3] bg-[#f8faff]/70 p-4 sm:p-6">
+          <label className="flex items-center gap-2 text-sm font-semibold text-[#1c2e70]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
               <ImageIcon className="h-4 w-4" />
             </span>
             Galeri Foto DKV
@@ -348,7 +348,7 @@ export default function AdminDkvPage() {
               <span className="text-xs font-medium text-slate-600">Foto tersimpan ({existingBannerUrls.length})</span>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {existingBannerUrls.map((url, idx) => (
-                  <div key={idx} className="group relative aspect-[16/9] overflow-hidden rounded-lg border border-[#e3e0d8] bg-white">
+                  <div key={idx} className="group relative aspect-[16/9] overflow-hidden rounded-lg border border-[#dce5f3] bg-white">
                     <img src={url} alt={`Banner DKV ${idx}`} className="h-full w-full object-cover" />
                     <button
                       type="button"
@@ -365,10 +365,10 @@ export default function AdminDkvPage() {
 
           <label
             htmlFor="dkv_multiple_banners_input"
-            className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dedbd2] bg-white p-6 text-center transition hover:border-[#bd9142] hover:bg-[#fbf8f0]"
+            className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#dce5f3] bg-white p-6 text-center transition hover:border-[#3157bd] hover:bg-[#f4f7ff]"
           >
-            <Upload className="mb-2 h-5 w-5 text-[#a57c31]" />
-            <span className="text-xs font-semibold text-[#17231f]">Pilih beberapa foto sekaligus</span>
+            <Upload className="mb-2 h-5 w-5 text-[#2149b5]" />
+            <span className="text-xs font-semibold text-[#1c2e70]">Pilih beberapa foto sekaligus</span>
             <span className="mt-1 text-[11px] text-slate-500">PNG, JPG, WEBP (Maks. 5 MB per file)</span>
             <input
               id="dkv_multiple_banners_input"
@@ -403,8 +403,8 @@ export default function AdminDkvPage() {
 
         {/* 1. KOMPETENSI LULUSAN (PARAGRAF) */}
         <section className="space-y-4">
-          <label className="flex items-center gap-2 text-sm font-semibold text-[#17231f]">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+          <label className="flex items-center gap-2 text-sm font-semibold text-[#1c2e70]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
               <GraduationCap className="h-4 w-4" />
             </span>
             Kompetensi Lulusan
@@ -420,8 +420,8 @@ export default function AdminDkvPage() {
 
         {/* 2. LAPANGAN KERJA (PARAGRAF) */}
         <section className="space-y-4">
-          <label className="flex items-center gap-2 text-sm font-semibold text-[#17231f]">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+          <label className="flex items-center gap-2 text-sm font-semibold text-[#1c2e70]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
               <Briefcase className="h-4 w-4" />
             </span>
             Lapangan Kerja <span className="text-xs font-normal text-slate-500">(paragraf)</span>
@@ -437,8 +437,8 @@ export default function AdminDkvPage() {
 
         {/* 3. FASILITAS LABORATORIUM (POIN LIST) */}
         <section className="space-y-4">
-          <label className="flex items-center gap-2 text-sm font-semibold text-[#17231f]">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+          <label className="flex items-center gap-2 text-sm font-semibold text-[#1c2e70]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
               <Wrench className="h-4 w-4" />
             </span>
             Fasilitas Laboratorium <span className="text-xs font-normal text-slate-500">(satu poin per baris)</span>
@@ -454,8 +454,8 @@ export default function AdminDkvPage() {
 
         {/* 4. KEUNGGULAN (PARAGRAF) */}
         <section className="space-y-4">
-          <label className="flex items-center gap-2 text-sm font-semibold text-[#17231f]">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#f2efe7] text-[#a57c31]">
+          <label className="flex items-center gap-2 text-sm font-semibold text-[#1c2e70]">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#edf2ff] text-[#2149b5]">
               <Star className="h-4 w-4" />
             </span>
             Keunggulan <span className="text-xs font-normal text-slate-500">(paragraf)</span>
@@ -471,11 +471,11 @@ export default function AdminDkvPage() {
 
         <CustomSectionsEditor sections={customSections} onChange={setCustomSections} />
 
-        <div className="flex justify-end border-t border-[#e3e0d8] pt-5">
+        <div className="flex justify-end border-t border-[#dce5f3] pt-5">
           <button
             type="submit"
             disabled={saving || uploading}
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#d3aa5d] to-[#c99a42] px-6 py-3 text-sm font-semibold text-[#17231f] shadow-[0_6px_16px_rgba(201,154,66,0.25)] transition hover:from-[#dcb472] hover:to-[#d3aa5d] hover:shadow-[0_8px_20px_rgba(201,154,66,0.35)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#bd9142] active:scale-[0.98] disabled:cursor-wait disabled:opacity-50 disabled:shadow-none disabled:active:scale-100"
+            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-b from-[#5577d5] to-[#3157bd] px-6 py-3 text-sm font-semibold text-[#1c2e70] shadow-[0_6px_16px_rgba(49,87,189,0.25)] transition hover:from-[#6c88dc] hover:to-[#5577d5] hover:shadow-[0_8px_20px_rgba(49,87,189,0.35)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3157bd] active:scale-[0.98] disabled:cursor-wait disabled:opacity-50 disabled:shadow-none disabled:active:scale-100"
           >
             {saving || uploading ? (
               <>

@@ -49,6 +49,8 @@ const konsentrasiKeahlian = [
   { label: "TKJ", href: "/konsentrasi-keahlian/tkj" },
   { label: "TKR", href: "/konsentrasi-keahlian/tkr" },
   { label: "DKV", href: "/konsentrasi-keahlian/dkv" },
+  { label: "TBSM", href: "/konsentrasi-keahlian/tbsm" },
+  { label: "DPB", href: "/konsentrasi-keahlian/dpb" },
 ];
 
 const navigationDropdowns = [
@@ -63,14 +65,14 @@ const navigationDropdowns = [
     ],
   },
   {
-    id: "prestasi-mulia",
+    id: "info-mutu",
     title: "Informasi",
     items: [
-      { label: "Warta Mutu", href: "/prestasi-mulia/warta-mulia" },
-      { label: "Berita", href: "/prestasi-mulia/berita" },
-      { label: "Event", href: "/prestasi-mulia/event" },
-      { label: "Agenda", href: "/prestasi-mulia/agenda" },
-      { label: "Pengumuman", href: "/prestasi-mulia/pengumuman" },
+      { label: "Cakrawala Mutu", href: "/info-mutu/cakrawala-mutu" },
+      { label: "Berita", href: "/info-mutu/berita" },
+      { label: "Event", href: "/info-mutu/event" },
+      { label: "Agenda", href: "/info-mutu/agenda" },
+      { label: "Pengumuman", href: "/info-mutu/pengumuman" },
     ],
   },
 ];
@@ -206,7 +208,7 @@ export default function Navbar() {
                   {group.title}
                   <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${openDropdown === group.id ? "rotate-180" : ""}`} />
                 </button>
-                <div className={`absolute ${group.id === "prestasi-mulia" ? "right-0" : "left-0"} top-full z-50 w-64 rounded-xl border border-slate-200/80 bg-white p-3 shadow-xl shadow-slate-900/10 transition-all duration-200 ease-out ${openDropdown === group.id ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0 pointer-events-none"}`}>
+                <div className={`absolute ${group.id === "info-mutu" ? "right-0" : "left-0"} top-full z-50 w-64 rounded-xl border border-slate-200/80 bg-white p-3 shadow-xl shadow-slate-900/10 transition-all duration-200 ease-out ${openDropdown === group.id ? "visible translate-y-0 opacity-100" : "invisible -translate-y-2 opacity-0 pointer-events-none"}`}>
                   <ul className="space-y-1">
                     {group.items.map((item) => (
                       <li key={item.href}>
