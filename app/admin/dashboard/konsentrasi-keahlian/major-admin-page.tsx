@@ -10,6 +10,7 @@ import { parseCustomSections, type CustomSection } from '@/lib/custom-sections'
 type MajorRow = {
   id: string
   name: string
+  description: string | null
   head_of_major: string | null
   graduate_competency: string | null
   job_intro: string | null
